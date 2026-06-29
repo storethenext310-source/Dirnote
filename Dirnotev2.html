@@ -1,0 +1,7636 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<meta
+name="theme-color"
+content="#0F172A">
+
+<title>Dirnote V2</title>
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+--bg:#0F172A;
+--card:#1E293B;
+--primary:#38BDF8;
+--success:#22C55E;
+--danger:#EF4444;
+--border:#334155;
+--text:#FFFFFF;
+--text2:#94A3B8;
+
+}
+
+body{
+
+background:var(--bg);
+
+color:var(--text);
+
+padding-bottom:90px;
+
+}
+
+button{
+
+border:none;
+
+background:none;
+
+cursor:pointer;
+
+font-family:inherit;
+
+}
+
+input,
+textarea,
+select{
+
+width:100%;
+
+padding:14px;
+
+border-radius:14px;
+
+border:1px solid var(--border);
+
+background:#0B1220;
+
+color:white;
+
+font-size:15px;
+
+outline:none;
+
+margin-top:8px;
+
+}
+
+textarea{
+
+resize:none;
+
+min-height:100px;
+
+}
+
+.header{
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+height:70px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 20px;
+
+background:#111827;
+
+border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.logo{
+
+font-size:24px;
+
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+.container{
+
+padding:20px;
+
+}
+
+.title{
+
+font-size:30px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.card{
+
+background:var(--card);
+
+border:1px solid var(--border);
+
+border-radius:22px;
+
+padding:20px;
+
+margin-bottom:18px;
+
+}
+
+.page{
+
+display:none;
+
+}
+
+.page.active{
+
+display:block;
+
+}
+
+.bottom-nav{
+
+position:fixed;
+
+left:0;
+
+bottom:0;
+
+width:100%;
+
+height:70px;
+
+background:#111827;
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+border-top:1px solid rgba(255,255,255,.05);
+
+z-index:999;
+
+}
+
+.bottom-nav button{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:4px;
+
+color:var(--text2);
+
+font-size:22px;
+
+}
+
+.bottom-nav button.active{
+
+color:var(--primary);
+
+}
+
+.bottom-nav span{
+
+font-size:11px;
+
+}
+
+.fab{
+
+position:fixed;
+
+right:20px;
+
+bottom:90px;
+
+width:62px;
+
+height:62px;
+
+border-radius:50%;
+
+background:var(--primary);
+
+color:white;
+
+font-size:34px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+z-index:999;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+
+📒 Dirnote V2
+
+</div>
+
+<div>
+
+☰
+
+</div>
+
+</header>
+
+<!-- =========================
+PART 1B
+SEMUA HALAMAN
+========================= -->
+
+<section id="home" class="page active">
+
+<div class="container">
+
+<h1 class="title">
+🏠 Dashboard
+</h1>
+
+<div class="card">
+
+<h2>Selamat Datang</h2>
+
+<p style="margin-top:10px;color:var(--text2);line-height:1.8;">
+
+Dirnote V2 siap digunakan.
+
+Dashboard akan dibuat pada Part 2.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="statistik" class="page">
+
+<div class="container">
+
+<h1 class="title">
+📊 Statistik
+</h1>
+
+<div class="card">
+
+Halaman Statistik.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="grafik" class="page">
+
+<div class="container">
+
+<h1 class="title">
+📈 Grafik
+</h1>
+
+<div class="card">
+
+Halaman Grafik.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="order" class="page">
+
+<div class="container">
+
+<h1 class="title">
+📝 Order
+</h1>
+
+<div class="card">
+
+Histori Order akan dibuat pada Part 3.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="target" class="page">
+
+<div class="container">
+
+<h1 class="title">
+🎯 Target
+</h1>
+
+<div class="card">
+
+Target Harian akan dibuat pada Part 6.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="hutang" class="page">
+
+<div class="container">
+
+<h1 class="title">
+💰 Hutang
+</h1>
+
+<div class="card">
+
+Menu Hutang akan dibuat pada Part 7.
+
+</div>
+
+</div>
+
+</section>
+
+<button
+class="fab"
+id="fabButton">
+
++
+
+</button>
+
+<!-- =========================
+PART 1C
+BOTTOM NAVIGATION
+========================= -->
+
+<nav class="bottom-nav">
+
+<button
+class="active"
+data-page="home">
+
+🏠
+
+<span>Home</span>
+
+</button>
+
+<button
+data-page="statistik">
+
+📊
+
+<span>Statistik</span>
+
+</button>
+
+<button
+data-page="grafik">
+
+📈
+
+<span>Grafik</span>
+
+</button>
+
+<button
+data-page="order">
+
+📝
+
+<span>Order</span>
+
+</button>
+
+<button
+data-page="target">
+
+🎯
+
+<span>Target</span>
+
+</button>
+
+<button
+data-page="hutang">
+
+💰
+
+<span>Hutang</span>
+
+</button>
+
+</nav>
+
+<script>
+
+/* =========================
+DIRNOTE V2
+DATABASE
+========================= */
+
+const DB="DIRNOTE_V2_DATABASE";
+
+let DIRNOTE=JSON.parse(
+
+localStorage.getItem(DB)
+
+)||{
+
+target:1500,
+
+orders:[],
+
+hutang:[],
+
+setting:{
+
+theme:"dark"
+
+}
+
+};
+
+/* =========================
+SAVE DATABASE
+========================= */
+
+function saveDatabase(){
+
+localStorage.setItem(
+
+DB,
+
+JSON.stringify(DIRNOTE)
+
+);
+
+}
+
+/* =========================
+LOAD DATABASE
+========================= */
+
+function loadDatabase(){
+
+const db=
+
+localStorage.getItem(DB);
+
+if(db){
+
+DIRNOTE=
+
+JSON.parse(db);
+
+}
+
+}
+
+loadDatabase();
+
+</script>
+
+<script>
+
+/* ===========================
+PART 1D
+NAVIGASI
+=========================== */
+
+const pages=document.querySelectorAll(".page");
+
+const navButtons=document.querySelectorAll(".bottom-nav button");
+
+navButtons.forEach(function(btn){
+
+btn.onclick=function(){
+
+navButtons.forEach(function(b){
+
+b.classList.remove("active");
+
+});
+
+btn.classList.add("active");
+
+pages.forEach(function(page){
+
+page.classList.remove("active");
+
+});
+
+const tujuan=document.getElementById(
+
+btn.dataset.page
+
+);
+
+if(tujuan){
+
+tujuan.classList.add("active");
+
+}
+
+};
+
+});
+
+/* ===========================
+FAB BUTTON
+=========================== */
+
+document.getElementById("fabButton").onclick=function(){
+
+alert(
+
+"Menu tambah akan aktif pada Part 2."
+
+);
+
+};
+
+/* ===========================
+SPLASH SCREEN
+=========================== */
+
+window.addEventListener("load",function(){
+
+const splash=document.createElement("div");
+
+splash.innerHTML=`
+
+<div style="text-align:center;">
+
+<div style="font-size:70px;">
+
+📒
+
+</div>
+
+<h1 style="margin-top:10px;">
+
+Dirnote V2
+
+</h1>
+
+<p style="margin-top:8px;color:#94A3B8;">
+
+Business Notebook
+
+</p>
+
+</div>
+
+`;
+
+Object.assign(splash.style,{
+
+position:"fixed",
+
+left:"0",
+
+top:"0",
+
+width:"100%",
+
+height:"100%",
+
+background:"#0F172A",
+
+display:"flex",
+
+justifyContent:"center",
+
+alignItems:"center",
+
+color:"white",
+
+zIndex:"999999",
+
+transition:".4s"
+
+});
+
+document.body.appendChild(splash);
+
+setTimeout(function(){
+
+splash.style.opacity="0";
+
+setTimeout(function(){
+
+splash.remove();
+
+},400);
+
+},1200);
+
+});
+
+/* ===========================
+AUTO SAVE
+=========================== */
+
+window.addEventListener(
+
+"beforeunload",
+
+saveDatabase
+
+);
+
+console.log("DIRNOTE V2");
+console.log("PART 1 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 2
+DASHBOARD
+===================================== -->
+
+<script>
+
+function formatNumber(n){
+
+return Number(n).toLocaleString("id-ID");
+
+}
+
+function renderDashboard(){
+
+const home=document.getElementById("home");
+
+if(!document.getElementById("dashboardHome")){
+
+home.querySelector(".container").insertAdjacentHTML("beforeend",`
+
+<div id="dashboardHome">
+
+<div class="card">
+
+<div style="font-size:14px;color:var(--text2);">
+
+Order Hari Ini
+
+</div>
+
+<div id="todayOrder"
+style="
+font-size:56px;
+font-weight:700;
+margin-top:10px;">
+
+0
+
+</div>
+
+<div style="margin-top:15px;">
+
+Target :
+
+<b id="targetOrder">
+
+0
+
+</b>
+
+</div>
+
+<div style="
+margin-top:18px;
+height:10px;
+background:#334155;
+border-radius:20px;
+overflow:hidden;">
+
+<div id="progressBar"
+style="
+height:100%;
+width:0%;
+background:#38BDF8;">
+
+</div>
+
+</div>
+
+</div>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;">
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+📦 Total Data
+
+</div>
+
+<h2 id="totalData">
+
+0
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+📈 Rata-rata
+
+</div>
+
+<h2 id="avgOrder">
+
+0
+
+</h2>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+🤖 AI Insight
+
+</h3>
+
+<p
+id="aiInsight"
+style="
+margin-top:15px;
+line-height:1.8;
+color:var(--text2);">
+
+Belum ada data.
+
+</p>
+
+</div>
+
+</div>
+
+`);
+
+}
+
+let totalHariIni=0;
+
+let totalSemua=0;
+
+const today=new Date().toISOString().split("T")[0];
+
+DIRNOTE.orders.forEach(item=>{
+
+totalSemua+=Number(item.jumlah);
+
+if(item.tanggal===today){
+
+totalHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+document.getElementById("todayOrder").innerHTML=
+
+formatNumber(totalHariIni);
+
+document.getElementById("targetOrder").innerHTML=
+
+formatNumber(DIRNOTE.target);
+
+document.getElementById("totalData").innerHTML=
+
+DIRNOTE.orders.length;
+
+document.getElementById("avgOrder").innerHTML=
+
+DIRNOTE.orders.length?
+
+formatNumber(
+
+Math.round(
+
+totalSemua/
+
+DIRNOTE.orders.length
+
+)
+
+)
+
+:"0";
+
+let persen=0;
+
+if(DIRNOTE.target>0){
+
+persen=(
+
+totalHariIni/
+
+DIRNOTE.target
+
+)*100;
+
+}
+
+if(persen>100){
+
+persen=100;
+
+}
+
+document.getElementById("progressBar").style.width=
+
+persen+"%";
+
+let insight="";
+
+if(DIRNOTE.orders.length==0){
+
+insight="Belum ada data order. Tekan tombol + untuk mulai mencatat.";
+
+}else if(totalHariIni>=DIRNOTE.target){
+
+insight="✅ Target hari ini sudah tercapai.";
+
+}else{
+
+insight="⚠️ Target hari ini belum tercapai.";
+
+}
+
+document.getElementById("aiInsight").innerHTML=
+
+insight;
+
+}
+
+renderDashboard();
+
+/* =====================================
+FAB
+===================================== */
+
+document.getElementById("fabButton").onclick=function(){
+
+alert(
+
+"Form Tambah Order akan dibuat pada Part 3."
+
+);
+
+};
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 3A.1
+MODAL TAMBAH ORDER
+===================================== -->
+
+<style>
+
+.modal{
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.65);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:9999;
+}
+
+.modal.show{
+display:flex;
+}
+
+.modal-box{
+width:100%;
+max-width:430px;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:22px;
+padding:22px;
+}
+
+.modal-title{
+font-size:24px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.form-group{
+margin-bottom:16px;
+}
+
+.form-group label{
+display:block;
+margin-bottom:8px;
+color:var(--text2);
+font-size:14px;
+}
+
+.modal-footer{
+display:flex;
+gap:12px;
+margin-top:20px;
+}
+
+.modal-footer button{
+flex:1;
+padding:14px;
+border-radius:14px;
+font-size:15px;
+font-weight:600;
+}
+
+.btn-batal{
+background:#334155;
+color:white;
+}
+
+.btn-simpan{
+background:var(--primary);
+color:white;
+}
+
+</style>
+
+<div id="modalOrder" class="modal">
+
+<div class="modal-box">
+
+<div class="modal-title">
+
+➕ Tambah Order
+
+</div>
+
+<div class="form-group">
+
+<label>Tanggal</label>
+
+<input
+type="date"
+id="orderTanggal">
+
+</div>
+
+<div class="form-group">
+
+<label>Jumlah Order</label>
+
+<input
+type="number"
+id="orderJumlah"
+placeholder="Contoh : 1250">
+
+</div>
+
+<div class="form-group">
+
+<label>Catatan</label>
+
+<textarea
+id="orderCatatan"
+placeholder="Catatan hari ini..."></textarea>
+
+</div>
+
+<div class="modal-footer">
+
+<button
+class="btn-batal"
+id="btnBatalOrder">
+
+Batal
+
+</button>
+
+<button
+class="btn-simpan"
+id="btnSimpanOrder">
+
+Simpan
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* =====================================
+PART 3A.1
+BUKA & TUTUP MODAL
+===================================== */
+
+const modalOrder=
+document.getElementById("modalOrder");
+
+const btnTambah=
+document.getElementById("fabButton");
+
+btnTambah.onclick=function(){
+
+modalOrder.classList.add("show");
+
+document.getElementById("orderTanggal").valueAsDate=
+new Date();
+
+};
+
+document.getElementById("btnBatalOrder").onclick=function(){
+
+modalOrder.classList.remove("show");
+
+};
+
+modalOrder.onclick=function(e){
+
+if(e.target===modalOrder){
+
+modalOrder.classList.remove("show");
+
+}
+
+};
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 3A.2
+SIMPAN ORDER
+===================================== -->
+
+<script>
+
+document.getElementById("btnSimpanOrder").onclick=function(){
+
+const tanggal=
+document.getElementById("orderTanggal").value;
+
+const jumlah=
+Number(
+document.getElementById("orderJumlah").value
+);
+
+const catatan=
+document.getElementById("orderCatatan").value;
+
+if(tanggal==""){
+
+alert("Tanggal wajib diisi.");
+
+return;
+
+}
+
+if(jumlah<=0){
+
+alert("Jumlah order harus lebih dari 0.");
+
+return;
+
+}
+
+DIRNOTE.orders.push({
+
+id:Date.now(),
+
+tanggal:tanggal,
+
+jumlah:jumlah,
+
+catatan:catatan
+
+});
+
+saveDatabase();
+
+document.getElementById("orderJumlah").value="";
+
+document.getElementById("orderCatatan").value="";
+
+modalOrder.classList.remove("show");
+
+if(typeof renderDashboard==="function"){
+
+renderDashboard();
+
+}
+
+alert("✅ Order berhasil disimpan.");
+
+};
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 3A.3
+HISTORI ORDER
+===================================== -->
+
+<script>
+
+function renderOrderPage(){
+
+const page=document.getElementById("order");
+
+page.innerHTML=`
+
+<div class="container">
+
+<h1 class="title">
+📝 Histori Order
+</h1>
+
+<div class="card">
+
+<input
+type="text"
+id="cariOrder"
+placeholder="Cari tanggal atau catatan...">
+
+</div>
+
+<div id="orderList"></div>
+
+</div>
+
+`;
+
+renderOrderList();
+
+const cari=document.getElementById("cariOrder");
+
+cari.oninput=function(){
+
+renderOrderList(this.value);
+
+};
+
+}
+
+function renderOrderList(keyword=""){
+
+const list=document.getElementById("orderList");
+
+if(!list) return;
+
+list.innerHTML="";
+
+let data=[...DIRNOTE.orders];
+
+data.reverse();
+
+data=data.filter(function(item){
+
+return(
+
+item.tanggal.toLowerCase().includes(keyword.toLowerCase()) ||
+
+(item.catatan||"").toLowerCase().includes(keyword.toLowerCase())
+
+);
+
+});
+
+if(data.length===0){
+
+list.innerHTML=`
+
+<div class="card">
+
+Belum ada histori order.
+
+</div>
+
+`;
+
+return;
+
+}
+
+data.forEach(function(item){
+
+list.innerHTML+=`
+
+<div class="card">
+
+<div style="display:flex;justify-content:space-between;align-items:center;">
+
+<div>
+
+<div style="font-size:13px;color:var(--text2);">
+
+${item.tanggal}
+
+</div>
+
+<div style="font-size:30px;font-weight:700;margin-top:8px;">
+
+${formatNumber(item.jumlah)}
+
+</div>
+
+</div>
+
+</div>
+
+<div style="margin-top:12px;color:var(--text2);">
+
+${item.catatan || "-"}
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+renderOrderPage();
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 4
+EDIT & HAPUS ORDER
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 4
+EDIT & HAPUS ORDER
+=========================== */
+
+let editId = null;
+
+/* ===========================
+RENDER ULANG LIST
+=========================== */
+
+const renderOrderListLama = renderOrderList;
+
+renderOrderList = function(keyword=""){
+
+renderOrderListLama(keyword);
+
+const list=document.getElementById("orderList");
+
+if(!list) return;
+
+const cards=list.querySelectorAll(".card");
+
+let data=[...DIRNOTE.orders];
+
+data.reverse();
+
+data=data.filter(function(item){
+
+return(
+
+item.tanggal.toLowerCase().includes(keyword.toLowerCase()) ||
+
+(item.catatan||"").toLowerCase().includes(keyword.toLowerCase())
+
+);
+
+});
+
+cards.forEach(function(card,index){
+
+if(!data[index]) return;
+
+card.insertAdjacentHTML("beforeend",`
+
+<div style="
+display:flex;
+justify-content:flex-end;
+gap:10px;
+margin-top:18px;">
+
+<button
+onclick="editOrder(${data[index].id})"
+style="
+background:#2563EB;
+color:white;
+padding:10px 16px;
+border-radius:12px;">
+
+✏ Edit
+
+</button>
+
+<button
+onclick="hapusOrder(${data[index].id})"
+style="
+background:#EF4444;
+color:white;
+padding:10px 16px;
+border-radius:12px;">
+
+🗑 Hapus
+
+</button>
+
+</div>
+
+`);
+
+});
+
+};
+
+/* ===========================
+EDIT ORDER
+=========================== */
+
+function editOrder(id){
+
+const data=DIRNOTE.orders.find(function(item){
+
+return item.id===id;
+
+});
+
+if(!data) return;
+
+editId=id;
+
+document.getElementById("orderTanggal").value=data.tanggal;
+document.getElementById("orderJumlah").value=data.jumlah;
+document.getElementById("orderCatatan").value=data.catatan;
+
+document.getElementById("btnSimpanOrder").innerHTML="Update Order";
+
+modalOrder.classList.add("show");
+
+}
+
+/* ===========================
+HAPUS ORDER
+=========================== */
+
+function hapusOrder(id){
+
+if(!confirm("Yakin ingin menghapus order ini?")){
+
+return;
+
+}
+
+DIRNOTE.orders=DIRNOTE.orders.filter(function(item){
+
+return item.id!==id;
+
+});
+
+saveDatabase();
+
+renderDashboard();
+
+renderOrderList();
+
+}
+
+/* ===========================
+OVERRIDE SIMPAN
+=========================== */
+
+document.getElementById("btnSimpanOrder").onclick=function(){
+
+const tanggal=document.getElementById("orderTanggal").value;
+
+const jumlah=Number(
+document.getElementById("orderJumlah").value
+);
+
+const catatan=
+document.getElementById("orderCatatan").value;
+
+if(tanggal==""){
+
+alert("Tanggal wajib diisi.");
+
+return;
+
+}
+
+if(jumlah<=0){
+
+alert("Jumlah order harus lebih dari 0.");
+
+return;
+
+}
+
+if(editId===null){
+
+DIRNOTE.orders.push({
+
+id:Date.now(),
+
+tanggal:tanggal,
+
+jumlah:jumlah,
+
+catatan:catatan
+
+});
+
+}else{
+
+const index=DIRNOTE.orders.findIndex(function(item){
+
+return item.id===editId;
+
+});
+
+DIRNOTE.orders[index]={
+
+id:editId,
+
+tanggal:tanggal,
+
+jumlah:jumlah,
+
+catatan:catatan
+
+};
+
+editId=null;
+
+document.getElementById("btnSimpanOrder").innerHTML="Simpan";
+
+}
+
+saveDatabase();
+
+document.getElementById("orderTanggal").value="";
+document.getElementById("orderJumlah").value="";
+document.getElementById("orderCatatan").value="";
+
+modalOrder.classList.remove("show");
+
+renderDashboard();
+
+renderOrderList();
+
+};
+
+/* ===========================
+LOAD PERTAMA
+=========================== */
+
+renderOrderList();
+
+console.log("PART 4 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 5
+STATISTIK
+===================================== -->
+
+<script>
+
+function renderStatistik(){
+
+const page=document.getElementById("statistik");
+
+let total=0;
+let rata=0;
+let tertinggi=0;
+let terendah=0;
+let targetTercapai=0;
+
+if(DIRNOTE.orders.length){
+
+terendah=DIRNOTE.orders[0].jumlah;
+
+}
+
+DIRNOTE.orders.forEach(function(item){
+
+const jumlah=Number(item.jumlah);
+
+total+=jumlah;
+
+if(jumlah>tertinggi){
+
+tertinggi=jumlah;
+
+}
+
+if(jumlah<terendah){
+
+terendah=jumlah;
+
+}
+
+if(jumlah>=DIRNOTE.target){
+
+targetTercapai++;
+
+}
+
+});
+
+if(DIRNOTE.orders.length){
+
+rata=Math.round(total/DIRNOTE.orders.length);
+
+}
+
+let persen=0;
+
+if(DIRNOTE.orders.length){
+
+persen=Math.round(
+
+(targetTercapai/DIRNOTE.orders.length)*100
+
+);
+
+}
+
+page.innerHTML=`
+
+<div class="container">
+
+<h1 class="title">
+
+📊 Statistik
+
+</h1>
+
+<div style="display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;">
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Total Order
+
+</div>
+
+<h2>
+
+${formatNumber(total)}
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Rata-rata
+
+</div>
+
+<h2>
+
+${formatNumber(rata)}
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Order Tertinggi
+
+</div>
+
+<h2>
+
+${formatNumber(tertinggi)}
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Order Terendah
+
+</div>
+
+<h2>
+
+${formatNumber(terendah)}
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Hari Target
+
+</div>
+
+<h2>
+
+${targetTercapai}
+
+</h2>
+
+</div>
+
+<div class="card">
+
+<div style="color:var(--text2);">
+
+Persentase
+
+</div>
+
+<h2>
+
+${persen}%
+
+</h2>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+}
+
+/* ===========================
+UPDATE OTOMATIS
+=========================== */
+
+const renderDashboardPart5=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart5();
+
+renderStatistik();
+
+};
+
+renderStatistik();
+
+console.log("PART 5 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 6
+GRAFIK ORDER
+===================================== -->
+
+<script>
+
+function renderGrafik(){
+
+const page=document.getElementById("grafik");
+
+let data=[...DIRNOTE.orders];
+
+data=data.slice(-7);
+
+page.innerHTML=`
+
+<div class="container">
+
+<h1 class="title">
+
+📈 Grafik Order
+
+</h1>
+
+<div class="card">
+
+<div id="chartBar"
+style="
+height:250px;
+display:flex;
+align-items:flex-end;
+justify-content:space-between;
+gap:10px;">
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+const chart=document.getElementById("chartBar");
+
+if(data.length===0){
+
+chart.innerHTML=`
+
+<div style="
+margin:auto;
+color:var(--text2);">
+
+Belum ada data order.
+
+</div>
+
+`;
+
+return;
+
+}
+
+let max=Math.max(...data.map(function(item){
+
+return Number(item.jumlah);
+
+}));
+
+data.forEach(function(item){
+
+const tinggi=Math.max(
+
+20,
+
+(Number(item.jumlah)/max)*200
+
+);
+
+chart.innerHTML+=`
+
+<div style="
+flex:1;
+display:flex;
+flex-direction:column;
+align-items:center;">
+
+<div
+title="${formatNumber(item.jumlah)}"
+style="
+width:100%;
+max-width:42px;
+height:${tinggi}px;
+background:var(--primary);
+border-radius:12px 12px 0 0;
+transition:.3s;">
+
+</div>
+
+<div style="
+margin-top:8px;
+font-size:11px;
+color:var(--text2);">
+
+${item.tanggal.substring(8,10)}
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+/* ===========================
+UPDATE OTOMATIS
+=========================== */
+
+const renderDashboardPart6=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart6();
+
+renderStatistik();
+
+renderGrafik();
+
+};
+
+renderGrafik();
+
+console.log("PART 6 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7
+TARGET HARIAN
+===================================== -->
+
+<script>
+
+function renderTarget(){
+
+const page=document.getElementById("target");
+
+let totalHariIni=0;
+
+const today=new Date().toISOString().split("T")[0];
+
+DIRNOTE.orders.forEach(function(item){
+
+if(item.tanggal===today){
+
+totalHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+let persen=0;
+
+if(DIRNOTE.target>0){
+
+persen=Math.round(
+
+(totalHariIni/DIRNOTE.target)*100
+
+);
+
+}
+
+if(persen>100){
+
+persen=100;
+
+}
+
+let status="❌ Belum Tercapai";
+
+if(totalHariIni>=DIRNOTE.target){
+
+status="✅ Target Tercapai";
+
+}
+
+page.innerHTML=`
+
+<div class="container">
+
+<h1 class="title">
+
+🎯 Target Harian
+
+</h1>
+
+<div class="card">
+
+<label>Target Order / Hari</label>
+
+<input
+id="inputTarget"
+type="number"
+value="${DIRNOTE.target}">
+
+<button
+id="btnSaveTarget"
+style="
+margin-top:15px;
+width:100%;
+padding:14px;
+background:var(--primary);
+color:white;
+border-radius:14px;">
+
+Simpan Target
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Progress Hari Ini</h3>
+
+<h1 style="
+font-size:50px;
+margin-top:15px;">
+
+${persen}%
+
+</h1>
+
+<p style="
+margin-top:10px;
+color:var(--text2);">
+
+${formatNumber(totalHariIni)} /
+${formatNumber(DIRNOTE.target)} Order
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+${status}
+
+</h2>
+
+</div>
+
+</div>
+
+`;
+
+document.getElementById("btnSaveTarget").onclick=function(){
+
+const nilai=Number(
+
+document.getElementById("inputTarget").value
+
+);
+
+if(nilai<=0){
+
+alert("Target tidak valid.");
+
+return;
+
+}
+
+DIRNOTE.target=nilai;
+
+saveDatabase();
+
+renderDashboard();
+
+renderTarget();
+
+renderStatistik();
+
+if(typeof renderGrafik==="function"){
+
+renderGrafik();
+
+}
+
+alert("✅ Target berhasil disimpan.");
+
+};
+
+}
+
+/* ===========================
+LOAD
+=========================== */
+
+renderTarget();
+
+/* ===========================
+AUTO REFRESH
+=========================== */
+
+const renderDashboardPart7=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart7();
+
+renderStatistik();
+
+renderGrafik();
+
+renderTarget();
+
+};
+
+console.log("PART 7 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.1
+HALAMAN HUTANG + MODAL
+===================================== -->
+
+<style>
+
+#modalHutang{
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.65);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:9999;
+}
+
+#modalHutang.show{
+display:flex;
+}
+
+#modalHutang .modal-box{
+width:100%;
+max-width:430px;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:22px;
+padding:22px;
+}
+
+.hutang-info{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-bottom:18px;
+}
+
+.hutang-box{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:18px;
+padding:18px;
+text-align:center;
+}
+
+.hutang-box h2{
+margin-top:8px;
+font-size:24px;
+}
+
+.btn-primary{
+width:100%;
+padding:15px;
+border-radius:14px;
+background:var(--primary);
+color:#fff;
+font-size:16px;
+font-weight:600;
+}
+
+</style>
+
+<script>
+
+/* ===========================
+HALAMAN HUTANG
+=========================== */
+
+function renderHutang(){
+
+const page=document.getElementById("hutang");
+
+page.innerHTML=`
+
+<div class="container">
+
+<h1 class="title">
+💰 Manajemen Hutang
+</h1>
+
+<div class="hutang-info">
+
+<div class="hutang-box">
+
+<div style="color:var(--text2)">
+Total Hutang
+</div>
+
+<h2 id="totalHutang">
+Rp 0
+</h2>
+
+</div>
+
+<div class="hutang-box">
+
+<div style="color:var(--text2)">
+Belum Lunas
+</div>
+
+<h2 id="jumlahBelumLunas">
+0
+</h2>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<button
+id="btnTambahHutang"
+class="btn-primary">
+
++ Tambah Hutang
+
+</button>
+
+</div>
+
+<div id="hutangList">
+
+<div class="card">
+
+Belum ada data hutang.
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+renderHutangList();
+
+}
+
+/* ===========================
+LIST HUTANG
+=========================== */
+
+function renderHutangList(){
+
+const list=document.getElementById("hutangList");
+
+if(!list) return;
+
+list.innerHTML="";
+
+let total=0;
+let belum=0;
+
+if(DIRNOTE.hutang.length==0){
+
+document.getElementById("totalHutang").innerHTML="Rp 0";
+document.getElementById("jumlahBelumLunas").innerHTML="0";
+
+list.innerHTML=`
+<div class="card">
+Belum ada data hutang.
+</div>
+`;
+
+return;
+
+}
+
+DIRNOTE.hutang.forEach(function(item){
+
+if(item.status!="Lunas"){
+
+belum++;
+
+total+=Number(item.sisa ?? item.nominal);
+
+}
+
+list.innerHTML+=`
+
+<div class="card">
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:flex-start;">
+
+<div>
+
+<b>${item.nama}</b>
+
+<br>
+
+<span style="color:var(--text2);">
+
+${item.tanggal}
+
+</span>
+
+<br><br>
+
+<span style="
+font-size:13px;
+color:${item.status=="Lunas"?"#22C55E":"#F59E0B"}">
+
+${item.status}
+
+</span>
+
+</div>
+
+<div style="text-align:right">
+
+<div>
+
+<b>
+
+Rp ${formatNumber(item.sisa ?? item.nominal)}
+
+</b>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("totalHutang").innerHTML=
+
+"Rp "+formatNumber(total);
+
+document.getElementById("jumlahBelumLunas").innerHTML=
+
+belum;
+
+}
+
+renderHutang();
+
+</script>
+
+<div id="modalHutang">
+
+<div class="modal-box">
+
+<h2 style="margin-bottom:20px;">
+💰 Tambah Hutang
+</h2>
+
+<div class="form-group">
+
+<label>Nama</label>
+
+<input
+id="hutangNama"
+type="text"
+placeholder="Nama pemberi hutang">
+
+</div>
+
+<div class="form-group">
+
+<label>Nominal</label>
+
+<input
+id="hutangNominal"
+type="number"
+placeholder="5000000">
+
+</div>
+
+<div class="form-group">
+
+<label>Tanggal</label>
+
+<input
+id="hutangTanggal"
+type="date">
+
+</div>
+
+<div class="form-group">
+
+<label>Catatan</label>
+
+<textarea
+id="hutangCatatan"
+placeholder="Catatan"></textarea>
+
+</div>
+
+<div class="modal-footer">
+
+<button
+class="btn-batal"
+id="btnBatalHutang">
+
+Batal
+
+</button>
+
+<button
+class="btn-simpan"
+id="btnSimpanHutang">
+
+Simpan
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* ===========================
+MODAL HUTANG
+=========================== */
+
+const modalHutang=document.getElementById("modalHutang");
+
+document.addEventListener("click",function(e){
+
+if(e.target.id=="btnTambahHutang"){
+
+modalHutang.classList.add("show");
+
+document.getElementById("hutangTanggal").valueAsDate=new Date();
+
+}
+
+});
+
+document.getElementById("btnBatalHutang").onclick=function(){
+
+modalHutang.classList.remove("show");
+
+};
+
+modalHutang.onclick=function(e){
+
+if(e.target===modalHutang){
+
+modalHutang.classList.remove("show");
+
+}
+
+};
+
+console.log("PART 7.1 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.2
+SIMPAN • EDIT • HAPUS • CICIL • LUNAS
+===================================== -->
+
+<script>
+
+let editHutangId=null;
+
+/* ===========================
+SIMPAN HUTANG
+=========================== */
+
+document.getElementById("btnSimpanHutang").onclick=function(){
+
+const nama=document.getElementById("hutangNama").value.trim();
+const nominal=Number(document.getElementById("hutangNominal").value);
+const tanggal=document.getElementById("hutangTanggal").value;
+const catatan=document.getElementById("hutangCatatan").value;
+
+if(nama==""){
+alert("Nama wajib diisi.");
+return;
+}
+
+if(nominal<=0){
+alert("Nominal tidak valid.");
+return;
+}
+
+if(editHutangId===null){
+
+DIRNOTE.hutang.push({
+
+id:Date.now(),
+
+nama,
+
+nominal,
+
+sisa:nominal,
+
+terbayar:0,
+
+tanggal,
+
+catatan,
+
+status:"Belum Lunas",
+
+riwayat:[]
+
+});
+
+}else{
+
+const index=DIRNOTE.hutang.findIndex(x=>x.id===editHutangId);
+
+DIRNOTE.hutang[index]={
+
+...DIRNOTE.hutang[index],
+
+nama,
+
+nominal,
+
+tanggal,
+
+catatan
+
+};
+
+editHutangId=null;
+
+document.getElementById("btnSimpanHutang").innerHTML="Simpan";
+
+}
+
+saveDatabase();
+
+modalHutang.classList.remove("show");
+
+document.getElementById("hutangNama").value="";
+document.getElementById("hutangNominal").value="";
+document.getElementById("hutangTanggal").value="";
+document.getElementById("hutangCatatan").value="";
+
+renderHutangList();
+
+};
+
+/* ===========================
+OVERRIDE LIST
+=========================== */
+
+const renderHutangListLama=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListLama();
+
+const list=document.getElementById("hutangList");
+
+if(!list) return;
+
+const cards=list.querySelectorAll(".card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+cards[index].insertAdjacentHTML("beforeend",`
+
+<hr style="margin:15px 0;border-color:#334155;">
+
+<div style="font-size:13px;color:#94A3B8">
+
+Terbayar :
+Rp ${formatNumber(item.terbayar||0)}
+
+<br>
+
+Sisa :
+Rp ${formatNumber(item.sisa||0)}
+
+</div>
+
+<div style="
+display:flex;
+gap:8px;
+margin-top:15px;
+flex-wrap:wrap;">
+
+<button
+onclick="editHutang(${item.id})"
+style="
+background:#2563EB;
+color:white;
+padding:10px 14px;
+border-radius:10px;">
+
+✏️
+
+</button>
+
+<button
+onclick="cicilHutang(${item.id})"
+style="
+background:#F59E0B;
+color:white;
+padding:10px 14px;
+border-radius:10px;">
+
+💸
+
+</button>
+
+<button
+onclick="lunasHutang(${item.id})"
+style="
+background:#22C55E;
+color:white;
+padding:10px 14px;
+border-radius:10px;">
+
+✅
+
+</button>
+
+<button
+onclick="hapusHutang(${item.id})"
+style="
+background:#EF4444;
+color:white;
+padding:10px 14px;
+border-radius:10px;">
+
+🗑️
+
+</button>
+
+</div>
+
+`);
+
+});
+
+};
+
+/* ===========================
+EDIT
+=========================== */
+
+function editHutang(id){
+
+const data=DIRNOTE.hutang.find(x=>x.id===id);
+
+if(!data) return;
+
+editHutangId=id;
+
+document.getElementById("hutangNama").value=data.nama;
+document.getElementById("hutangNominal").value=data.nominal;
+document.getElementById("hutangTanggal").value=data.tanggal;
+document.getElementById("hutangCatatan").value=data.catatan;
+
+document.getElementById("btnSimpanHutang").innerHTML="Update";
+
+modalHutang.classList.add("show");
+
+}
+
+/* ===========================
+HAPUS
+=========================== */
+
+function hapusHutang(id){
+
+if(!confirm("Hapus data hutang?")) return;
+
+DIRNOTE.hutang=DIRNOTE.hutang.filter(x=>x.id!==id);
+
+saveDatabase();
+
+renderHutangList();
+
+}
+
+/* ===========================
+CICIL
+=========================== */
+
+function cicilHutang(id){
+
+const data=DIRNOTE.hutang.find(x=>x.id===id);
+
+if(!data) return;
+
+let bayar=prompt("Nominal cicilan");
+
+if(bayar===null) return;
+
+bayar=Number(bayar);
+
+if(bayar<=0){
+alert("Nominal tidak valid.");
+return;
+}
+
+if(bayar>data.sisa){
+bayar=data.sisa;
+}
+
+data.terbayar+=bayar;
+
+data.sisa-=bayar;
+
+data.riwayat.push({
+
+tanggal:new Date().toISOString().split("T")[0],
+
+nominal:bayar
+
+});
+
+if(data.sisa<=0){
+
+data.sisa=0;
+
+data.status="Lunas";
+
+}
+
+saveDatabase();
+
+renderHutangList();
+
+}
+
+/* ===========================
+LUNAS
+=========================== */
+
+function lunasHutang(id){
+
+const data=DIRNOTE.hutang.find(x=>x.id===id);
+
+if(!data) return;
+
+if(!confirm("Tandai hutang menjadi lunas?")) return;
+
+data.terbayar=data.nominal;
+
+data.sisa=0;
+
+data.status="Lunas";
+
+saveDatabase();
+
+renderHutangList();
+
+}
+
+/* ===========================
+REFRESH
+=========================== */
+
+renderHutangList();
+
+console.log("PART 7.2 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.3
+RINGKASAN HUTANG
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.3
+SUMMARY HUTANG
+=========================== */
+
+const renderHutangListPart73=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListPart73();
+
+const totalCard=document.getElementById("totalHutang");
+
+if(!totalCard) return;
+
+let totalHutang=0;
+let totalSisa=0;
+let totalTerbayar=0;
+let belumLunas=0;
+let lunas=0;
+
+DIRNOTE.hutang.forEach(function(item){
+
+totalHutang+=Number(item.nominal||0);
+totalSisa+=Number(item.sisa||0);
+totalTerbayar+=Number(item.terbayar||0);
+
+if(item.status=="Lunas"){
+lunas++;
+}else{
+belumLunas++;
+}
+
+});
+
+const ringkasan=`
+
+<div class="card" id="summaryHutang">
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;">
+
+<div>
+
+<div style="color:var(--text2);font-size:13px;">
+Total Hutang
+</div>
+
+<h2 style="margin-top:6px;">
+Rp ${formatNumber(totalHutang)}
+</h2>
+
+</div>
+
+<div>
+
+<div style="color:var(--text2);font-size:13px;">
+Sisa Hutang
+</div>
+
+<h2 style="margin-top:6px;color:#F59E0B;">
+Rp ${formatNumber(totalSisa)}
+</h2>
+
+</div>
+
+<div>
+
+<div style="color:var(--text2);font-size:13px;">
+Sudah Dibayar
+</div>
+
+<h2 style="margin-top:6px;color:#22C55E;">
+Rp ${formatNumber(totalTerbayar)}
+</h2>
+
+</div>
+
+<div>
+
+<div style="color:var(--text2);font-size:13px;">
+Status
+</div>
+
+<h2 style="margin-top:6px;">
+${belumLunas} Aktif • ${lunas} Lunas
+</h2>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+const container=document.querySelector("#hutang .container");
+
+if(container){
+
+const lama=document.getElementById("summaryHutang");
+
+if(lama){
+lama.remove();
+}
+
+container.insertAdjacentHTML("afterbegin",ringkasan);
+
+}
+
+};
+
+renderHutangList();
+
+console.log("PART 7.3 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.4
+RIWAYAT CICILAN
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.4
+RIWAYAT CICILAN
+=========================== */
+
+const renderHutangListPart74 = renderHutangList;
+
+renderHutangList = function(){
+
+renderHutangListPart74();
+
+const cards=document.querySelectorAll("#hutangList .card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+let html="";
+
+if(item.riwayat && item.riwayat.length){
+
+html+=`
+
+<hr style="
+margin:15px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<div style="
+font-size:13px;
+color:var(--text2);
+margin-bottom:10px;">
+
+📋 Riwayat Cicilan
+
+</div>
+
+`;
+
+item.riwayat.slice().reverse().forEach(function(r){
+
+html+=`
+
+<div style="
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+font-size:13px;">
+
+<span>${r.tanggal}</span>
+
+<b style="color:#22C55E;">
+Rp ${formatNumber(r.nominal)}
+</b>
+
+</div>
+
+`;
+
+});
+
+}else{
+
+html+=`
+
+<hr style="
+margin:15px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<div style="
+font-size:13px;
+color:var(--text2);">
+
+Belum ada riwayat cicilan.
+
+</div>
+
+`;
+
+}
+
+cards[index].insertAdjacentHTML("beforeend",html);
+
+});
+
+};
+
+renderHutangList();
+
+console.log("PART 7.4 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.5
+PROGRESS PELUNASAN
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.5
+PROGRESS PELUNASAN
+=========================== */
+
+const renderHutangListPart75 = renderHutangList;
+
+renderHutangList = function(){
+
+renderHutangListPart75();
+
+const cards=document.querySelectorAll("#hutangList .card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+const total=Number(item.nominal||0);
+const sisa=Number(item.sisa||total);
+
+let persen=0;
+
+if(total>0){
+
+persen=Math.round(((total-sisa)/total)*100);
+
+}
+
+if(persen<0) persen=0;
+if(persen>100) persen=100;
+
+let warna="#38BDF8";
+
+if(persen>=100){
+
+warna="#22C55E";
+
+}else if(persen>=50){
+
+warna="#F59E0B";
+
+}
+
+cards[index].insertAdjacentHTML("beforeend",`
+
+<div style="margin-top:18px;">
+
+<div style="
+display:flex;
+justify-content:space-between;
+font-size:13px;
+margin-bottom:8px;">
+
+<span style="color:var(--text2);">
+Progress Pelunasan
+</span>
+
+<b>
+${persen}%
+</b>
+
+</div>
+
+<div style="
+height:10px;
+background:#334155;
+border-radius:20px;
+overflow:hidden;">
+
+<div style="
+height:100%;
+width:${persen}%;
+background:${warna};
+transition:.4s;">
+
+</div>
+
+</div>
+
+<div style="
+display:flex;
+justify-content:space-between;
+margin-top:8px;
+font-size:12px;
+color:var(--text2);">
+
+<span>
+Terbayar
+Rp ${formatNumber(total-sisa)}
+</span>
+
+<span>
+Sisa
+Rp ${formatNumber(sisa)}
+</span>
+
+</div>
+
+</div>
+
+`);
+
+});
+
+};
+
+renderHutangList();
+
+console.log("PART 7.5 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.6
+FILTER HUTANG
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.6
+FILTER HUTANG
+=========================== */
+
+let filterHutang="Semua";
+
+const renderHutangListPart76=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListPart76();
+
+const container=document.querySelector("#hutang .container");
+
+if(!container) return;
+
+if(!document.getElementById("filterHutang")){
+
+const html=`
+
+<div
+id="filterHutang"
+style="
+display:flex;
+gap:10px;
+margin-bottom:18px;
+overflow:auto;">
+
+<button class="btnFilter activeFilter"
+data-filter="Semua">
+
+Semua
+
+</button>
+
+<button class="btnFilter"
+data-filter="Belum Lunas">
+
+Belum Lunas
+
+</button>
+
+<button class="btnFilter"
+data-filter="Lunas">
+
+Lunas
+
+</button>
+
+</div>
+
+`;
+
+const totalCard=container.querySelector(".card");
+
+if(totalCard){
+
+totalCard.insertAdjacentHTML("afterend",html);
+
+}
+
+}
+
+document.querySelectorAll(".btnFilter").forEach(function(btn){
+
+btn.style.padding="10px 18px";
+btn.style.borderRadius="30px";
+btn.style.background="#334155";
+btn.style.color="white";
+
+if(btn.dataset.filter==filterHutang){
+
+btn.style.background="#38BDF8";
+
+}
+
+btn.onclick=function(){
+
+filterHutang=this.dataset.filter;
+
+renderHutangList();
+
+};
+
+});
+
+const cards=document.querySelectorAll("#hutangList .card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+let tampil=true;
+
+if(filterHutang=="Belum Lunas"){
+
+tampil=item.status!="Lunas";
+
+}
+
+if(filterHutang=="Lunas"){
+
+tampil=item.status=="Lunas";
+
+}
+
+cards[index].style.display=tampil?"block":"none";
+
+});
+
+};
+
+renderHutangList();
+
+console.log("PART 7.6 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.7
+PENCARIAN HUTANG
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.7
+SEARCH HUTANG
+=========================== */
+
+let keywordHutang="";
+
+const renderHutangListPart77=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListPart77();
+
+const container=document.querySelector("#hutang .container");
+
+if(!container) return;
+
+/* ===========================
+SEARCH BOX
+=========================== */
+
+if(!document.getElementById("searchHutang")){
+
+const html=`
+
+<div class="card" id="searchCard">
+
+<input
+id="searchHutang"
+type="text"
+placeholder="🔍 Cari nama, tanggal atau catatan...">
+
+</div>
+
+`;
+
+const filter=document.getElementById("filterHutang");
+
+if(filter){
+
+filter.insertAdjacentHTML("afterend",html);
+
+}else{
+
+container.insertAdjacentHTML("afterbegin",html);
+
+}
+
+}
+
+const input=document.getElementById("searchHutang");
+
+input.value=keywordHutang;
+
+input.oninput=function(){
+
+keywordHutang=this.value.toLowerCase();
+
+renderHutangList();
+
+};
+
+/* ===========================
+FILTER PENCARIAN
+=========================== */
+
+const cards=document.querySelectorAll("#hutangList .card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+const cari=(
+
+(item.nama||"")+" "+
+
+(item.tanggal||"")+" "+
+
+(item.catatan||"")
+
+).toLowerCase();
+
+if(cari.includes(keywordHutang)){
+
+if(cards[index].style.display!="none"){
+
+cards[index].style.display="block";
+
+}
+
+}else{
+
+cards[index].style.display="none";
+
+}
+
+});
+
+};
+
+renderHutangList();
+
+console.log("PART 7.7 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.8
+SORTIR HUTANG
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.8
+SORTIR HUTANG
+=========================== */
+
+let sortHutang="Terbaru";
+
+const renderHutangListPart78=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListPart78();
+
+const container=document.querySelector("#hutang .container");
+
+if(!container) return;
+
+/* ===========================
+COMBO SORT
+=========================== */
+
+if(!document.getElementById("sortHutang")){
+
+const html=`
+
+<div class="card" id="sortCard">
+
+<label style="margin-bottom:8px;display:block;">
+Urutkan Data
+</label>
+
+<select id="sortHutang">
+
+<option>Terbaru</option>
+
+<option>Terlama</option>
+
+<option>Nominal Terbesar</option>
+
+<option>Nominal Terkecil</option>
+
+<option>Sisa Terbesar</option>
+
+<option>Sisa Terkecil</option>
+
+<option>Nama A-Z</option>
+
+<option>Nama Z-A</option>
+
+</select>
+
+</div>
+
+`;
+
+const search=document.getElementById("searchCard");
+
+if(search){
+
+search.insertAdjacentHTML("afterend",html);
+
+}else{
+
+container.insertAdjacentHTML("afterbegin",html);
+
+}
+
+}
+
+const combo=document.getElementById("sortHutang");
+
+combo.value=sortHutang;
+
+combo.onchange=function(){
+
+sortHutang=this.value;
+
+urutkanHutang();
+
+renderHutangList();
+
+};
+
+};
+
+/* ===========================
+FUNCTION SORT
+=========================== */
+
+function urutkanHutang(){
+
+switch(sortHutang){
+
+case "Terbaru":
+
+DIRNOTE.hutang.sort((a,b)=>b.id-a.id);
+
+break;
+
+case "Terlama":
+
+DIRNOTE.hutang.sort((a,b)=>a.id-b.id);
+
+break;
+
+case "Nominal Terbesar":
+
+DIRNOTE.hutang.sort((a,b)=>b.nominal-a.nominal);
+
+break;
+
+case "Nominal Terkecil":
+
+DIRNOTE.hutang.sort((a,b)=>a.nominal-b.nominal);
+
+break;
+
+case "Sisa Terbesar":
+
+DIRNOTE.hutang.sort((a,b)=>
+
+(b.sisa||0)-(a.sisa||0)
+
+);
+
+break;
+
+case "Sisa Terkecil":
+
+DIRNOTE.hutang.sort((a,b)=>
+
+(a.sisa||0)-(b.sisa||0)
+
+);
+
+break;
+
+case "Nama A-Z":
+
+DIRNOTE.hutang.sort((a,b)=>
+
+a.nama.localeCompare(b.nama)
+
+);
+
+break;
+
+case "Nama Z-A":
+
+DIRNOTE.hutang.sort((a,b)=>
+
+b.nama.localeCompare(a.nama)
+
+);
+
+break;
+
+}
+
+}
+
+urutkanHutang();
+
+renderHutangList();
+
+console.log("PART 7.8 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.9
+BACKUP & RESTORE HUTANG
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 7.9
+BACKUP & RESTORE
+=========================== */
+
+const renderHutangListPart79=renderHutangList;
+
+renderHutangList=function(){
+
+renderHutangListPart79();
+
+const container=document.querySelector("#hutang .container");
+
+if(!container) return;
+
+if(!document.getElementById("backupHutangCard")){
+
+const html=`
+
+<div class="card" id="backupHutangCard">
+
+<h3 style="margin-bottom:18px;">
+
+💾 Backup Data
+
+</h3>
+
+<button
+id="btnExportHutang"
+style="
+width:100%;
+padding:14px;
+background:#22C55E;
+color:white;
+border-radius:14px;
+margin-bottom:12px;">
+
+Export JSON
+
+</button>
+
+<button
+id="btnImportHutang"
+style="
+width:100%;
+padding:14px;
+background:#2563EB;
+color:white;
+border-radius:14px;">
+
+Import JSON
+
+</button>
+
+<input
+type="file"
+id="importFileHutang"
+accept=".json"
+style="display:none;">
+
+</div>
+
+`;
+
+container.appendChild(
+document.createRange().createContextualFragment(html)
+);
+
+/* =====================
+EXPORT
+===================== */
+
+document.getElementById("btnExportHutang").onclick=function(){
+
+const data=JSON.stringify(
+DIRNOTE.hutang,
+null,
+2
+);
+
+const blob=new Blob(
+
+[data],
+
+{type:"application/json"}
+
+);
+
+const url=URL.createObjectURL(blob);
+
+const a=document.createElement("a");
+
+a.href=url;
+
+a.download="DIRNOTE_HUTANG_BACKUP.json";
+
+a.click();
+
+URL.revokeObjectURL(url);
+
+};
+
+/* =====================
+IMPORT
+===================== */
+
+document.getElementById("btnImportHutang").onclick=function(){
+
+document.getElementById("importFileHutang").click();
+
+};
+
+document.getElementById("importFileHutang").onchange=function(e){
+
+const file=e.target.files[0];
+
+if(!file) return;
+
+const reader=new FileReader();
+
+reader.onload=function(){
+
+try{
+
+const data=
+
+JSON.parse(reader.result);
+
+if(!Array.isArray(data)){
+
+alert("File tidak valid.");
+
+return;
+
+}
+
+if(!confirm(
+
+"Import akan mengganti seluruh data hutang. Lanjutkan?"
+
+)) return;
+
+DIRNOTE.hutang=data;
+
+saveDatabase();
+
+renderHutangList();
+
+alert("✅ Data hutang berhasil diimport.");
+
+}catch(err){
+
+alert("File JSON tidak valid.");
+
+}
+
+};
+
+reader.readAsText(file);
+
+};
+
+}
+
+};
+
+renderHutangList();
+
+console.log("PART 7.9 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 8.1
+LAPORAN BISNIS
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 8.3
+AI INSIGHT
+=========================== */
+
+const renderLaporanPart83=renderLaporan;
+
+renderLaporan=function(){
+
+renderLaporanPart83();
+
+const laporan=document.getElementById("laporanBisnis");
+
+if(!laporan) return;
+
+let total=0;
+let tertinggi=0;
+let terendah=0;
+let targetTercapai=0;
+
+if(DIRNOTE.orders.length){
+
+terendah=Number(DIRNOTE.orders[0].jumlah);
+
+}
+
+DIRNOTE.orders.forEach(function(item){
+
+const j=Number(item.jumlah);
+
+total+=j;
+
+if(j>tertinggi){
+
+tertinggi=j;
+
+}
+
+if(j<terendah){
+
+terendah=j;
+
+}
+
+if(j>=DIRNOTE.target){
+
+targetTercapai++;
+
+}
+
+});
+
+const rata=
+
+DIRNOTE.orders.length?
+
+Math.round(total/DIRNOTE.orders.length):0;
+
+let insight="";
+
+if(DIRNOTE.orders.length==0){
+
+insight="Belum ada data order. Mulailah mencatat order setiap hari agar laporan menjadi lebih akurat.";
+
+}else if(rata>=DIRNOTE.target){
+
+insight="🔥 Performa sangat baik. Rata-rata order sudah berada di atas target harian.";
+
+}else if(targetTercapai>=DIRNOTE.orders.length/2){
+
+insight="👍 Sebagian besar target harian berhasil dicapai. Pertahankan konsistensi penjualan.";
+
+}else{
+
+insight="⚠️ Target masih sering belum tercapai. Fokus meningkatkan order harian agar rata-rata naik.";
+
+}
+
+laporan.insertAdjacentHTML("beforeend",`
+
+<div class="card"
+style="margin-top:20px;">
+
+<h3 style="margin-bottom:18px;">
+
+🤖 AI Insight
+
+</h3>
+
+<div style="line-height:2;">
+
+<div>
+📦 Total Data :
+<b>${DIRNOTE.orders.length}</b>
+</div>
+
+<div>
+📊 Rata-rata :
+<b>${formatNumber(rata)}</b>
+</div>
+
+<div>
+🚀 Order Tertinggi :
+<b>${formatNumber(tertinggi)}</b>
+</div>
+
+<div>
+📉 Order Terendah :
+<b>${formatNumber(terendah)}</b>
+</div>
+
+<div>
+🎯 Target Tercapai :
+<b>${targetTercapai}</b> Hari
+</div>
+
+<hr style="
+margin:18px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<div style="
+color:var(--text2);
+line-height:1.8;">
+
+${insight}
+
+</div>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderLaporan();
+
+console.log("PART 8.3 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 8.4
+DASHBOARD PERFORMA
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 8.4
+PERFORMA
+=========================== */
+
+const renderLaporanPart84=renderLaporan;
+
+renderLaporan=function(){
+
+renderLaporanPart84();
+
+const laporan=document.getElementById("laporanBisnis");
+
+if(!laporan) return;
+
+let total=0;
+let tertinggi=0;
+let target=DIRNOTE.target;
+let hariTarget=0;
+
+DIRNOTE.orders.forEach(function(item){
+
+const j=Number(item.jumlah);
+
+total+=j;
+
+if(j>tertinggi){
+
+tertinggi=j;
+
+}
+
+if(j>=target){
+
+hariTarget++;
+
+}
+
+});
+
+const rata=
+
+DIRNOTE.orders.length?
+
+Math.round(total/DIRNOTE.orders.length):0;
+
+let skor=0;
+
+if(target>0){
+
+skor=Math.round((rata/target)*100);
+
+}
+
+if(skor>100){
+
+skor=100;
+
+}
+
+let warna="#EF4444";
+
+if(skor>=80){
+
+warna="#22C55E";
+
+}else if(skor>=60){
+
+warna="#F59E0B";
+
+}
+
+laporan.insertAdjacentHTML("beforeend",`
+
+<div class="card">
+
+<h3 style="margin-bottom:20px;">
+
+🏆 Dashboard Performa
+
+</h3>
+
+<div style="display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;">
+
+<div class="hutang-box">
+
+<div style="color:var(--text2);">
+
+Skor Bisnis
+
+</div>
+
+<h1 style="
+font-size:42px;
+color:${warna};
+margin-top:10px;">
+
+${skor}
+
+</h1>
+
+</div>
+
+<div class="hutang-box">
+
+<div style="color:var(--text2);">
+
+Hari Capai Target
+
+</div>
+
+<h1 style="
+font-size:42px;
+margin-top:10px;">
+
+${hariTarget}
+
+</h1>
+
+</div>
+
+</div>
+
+<div style="margin-top:22px;">
+
+<div style="
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;">
+
+<span>Performa</span>
+
+<b>${skor}%</b>
+
+</div>
+
+<div style="
+height:12px;
+background:#334155;
+border-radius:20px;
+overflow:hidden;">
+
+<div style="
+height:100%;
+width:${skor}%;
+background:${warna};
+transition:.4s;">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderLaporan();
+
+console.log("PART 8.4 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 8.5
+DONUT PROGRESS
+TEMPEL PALING BAWAH
+===================================== -->
+
+<style>
+
+.reportDonut{
+width:170px;
+height:170px;
+margin:25px auto;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+transition:.4s;
+}
+
+.reportDonut::before{
+content:"";
+position:absolute;
+width:120px;
+height:120px;
+background:#1E293B;
+border-radius:50%;
+}
+
+.reportDonutCenter{
+position:relative;
+z-index:2;
+text-align:center;
+}
+
+.reportDonutCenter h1{
+font-size:34px;
+}
+
+.reportDonutCenter span{
+font-size:13px;
+color:var(--text2);
+}
+
+</style>
+
+<script>
+
+/* ===========================
+PART 8.5
+DONUT REPORT
+=========================== */
+
+const renderLaporanPart85=renderLaporan;
+
+renderLaporan=function(){
+
+renderLaporanPart85();
+
+const laporan=document.getElementById("laporanBisnis");
+
+if(!laporan) return;
+
+let total=0;
+
+DIRNOTE.orders.forEach(function(item){
+
+total+=Number(item.jumlah);
+
+});
+
+let persen=0;
+
+if(DIRNOTE.target>0){
+
+persen=Math.round(
+
+(total/DIRNOTE.target)*100
+
+);
+
+}
+
+if(persen>100){
+
+persen=100;
+
+}
+
+let warna="#EF4444";
+
+if(persen>=80){
+
+warna="#22C55E";
+
+}else if(persen>=60){
+
+warna="#F59E0B";
+
+}
+
+laporan.insertAdjacentHTML("beforeend",`
+
+<div class="card">
+
+<h3 style="text-align:center;margin-bottom:15px;">
+
+🍩 Progress Target
+
+</h3>
+
+<div
+class="reportDonut"
+style="background:
+conic-gradient(
+${warna} ${persen}%,
+#334155 0
+);">
+
+<div class="reportDonutCenter">
+
+<h1>
+
+${persen}%
+
+</h1>
+
+<span>
+
+Target
+
+</span>
+
+</div>
+
+</div>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:20px;">
+
+<div class="hutang-box">
+
+<div style="color:var(--text2);">
+
+Total Order
+
+</div>
+
+<h2>
+
+${formatNumber(total)}
+
+</h2>
+
+</div>
+
+<div class="hutang-box">
+
+<div style="color:var(--text2);">
+
+Target
+
+</div>
+
+<h2>
+
+${formatNumber(DIRNOTE.target)}
+
+</h2>
+
+</div>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderLaporan();
+
+console.log("PART 8.5 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 9
+ANALISIS HARI PENJUALAN
+===================================== -->
+
+<script>
+
+function renderAnalisaHari(){
+
+const page=document.getElementById("grafik");
+
+if(!page) return;
+
+const namaHari=[
+"Senin",
+"Selasa",
+"Rabu",
+"Kamis",
+"Jumat",
+"Sabtu"
+];
+
+let data={};
+
+namaHari.forEach(function(h){
+
+data[h]={
+total:0,
+jumlah:0,
+rata:0
+};
+
+});
+
+/* ===========================
+HITUNG ORDER
+(MINGGU TIDAK DIHITUNG)
+=========================== */
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const day=tgl.getDay();
+
+/* Lewati Minggu */
+
+if(day===0) return;
+
+const hari=namaHari[day-1];
+
+data[hari].total+=Number(item.jumlah);
+data[hari].jumlah++;
+
+});
+
+/* ===========================
+RATA-RATA
+=========================== */
+
+namaHari.forEach(function(h){
+
+if(data[h].jumlah>0){
+
+data[h].rata=Math.round(
+data[h].total/data[h].jumlah
+);
+
+}
+
+});
+
+/* ===========================
+URUTKAN
+=========================== */
+
+let ranking=[...namaHari];
+
+ranking.sort(function(a,b){
+
+return data[b].rata-data[a].rata;
+
+});
+
+const terbaik=ranking[0];
+const terburuk=ranking[ranking.length-1];
+
+/* ===========================
+CARD
+=========================== */
+
+let html=`
+
+<div class="card">
+
+<h3>📅 Analisis Hari Penjualan</h3>
+
+<div style="
+margin-top:20px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;">
+
+<div style="
+background:#1F2937;
+padding:15px;
+border-radius:16px;">
+
+<div style="color:#94A3B8">
+Hari Teramai
+</div>
+
+<h2 style="
+margin-top:10px;
+color:#22C55E;">
+
+${terbaik}
+
+</h2>
+
+<p style="margin-top:8px">
+
+${formatNumber(data[terbaik].rata)}
+Order
+
+</p>
+
+</div>
+
+<div style="
+background:#1F2937;
+padding:15px;
+border-radius:16px;">
+
+<div style="color:#94A3B8">
+Hari Tersepi
+</div>
+
+<h2 style="
+margin-top:10px;
+color:#EF4444;">
+
+${terburuk}
+
+</h2>
+
+<p style="margin-top:8px">
+
+${formatNumber(data[terburuk].rata)}
+Order
+
+</p>
+
+</div>
+
+</div>
+
+<div style="margin-top:25px;">
+
+`;
+
+ranking.forEach(function(h,i){
+
+html+=`
+
+<div style="
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #334155;">
+
+<div>
+
+${i+1}. ${h}
+
+</div>
+
+<div>
+
+<b>
+
+${formatNumber(data[h].rata)}
+
+</b>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+html+=`
+
+</div>
+
+</div>
+
+`;
+
+page.querySelector(".container").insertAdjacentHTML(
+
+"beforeend",
+
+html
+
+);
+
+}
+
+/* ===========================
+AUTO REFRESH
+=========================== */
+
+const renderGrafikPart9=renderGrafik;
+
+renderGrafik=function(){
+
+renderGrafikPart9();
+
+const lama=document.querySelector("#grafik .container .card:last-child");
+
+if(lama && lama.querySelector("h3")){
+
+lama.remove();
+
+}
+
+renderAnalisaHari();
+
+};
+
+renderGrafik();
+
+console.log("PART 9 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 9.2
+PERBANDINGAN MINGGUAN
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 9.2
+MINGGU INI VS MINGGU LALU
+=========================== */
+
+function renderPerbandinganMingguan(){
+
+const page=document.getElementById("grafik");
+
+if(!page) return;
+
+let mingguIni=0;
+let mingguLalu=0;
+
+const sekarang=new Date();
+
+function awalMinggu(tanggal){
+
+const d=new Date(tanggal);
+
+let hari=d.getDay();
+
+if(hari===0) hari=7;
+
+d.setHours(0,0,0,0);
+
+d.setDate(d.getDate()-(hari-1));
+
+return d;
+
+}
+
+const mulaiMingguIni=awalMinggu(sekarang);
+
+const mulaiMingguLalu=new Date(mulaiMingguIni);
+mulaiMingguLalu.setDate(mulaiMingguLalu.getDate()-7);
+
+const akhirMingguLalu=new Date(mulaiMingguIni);
+akhirMingguLalu.setDate(akhirMingguLalu.getDate()-1);
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+let hari=tgl.getDay();
+
+/* Minggu tidak dihitung */
+if(hari===0) return;
+
+const jumlah=Number(item.jumlah);
+
+if(tgl>=mulaiMingguIni){
+
+mingguIni+=jumlah;
+
+}else if(
+
+tgl>=mulaiMingguLalu &&
+tgl<=akhirMingguLalu
+
+){
+
+mingguLalu+=jumlah;
+
+}
+
+});
+
+let selisih=mingguIni-mingguLalu;
+
+let persen=0;
+
+if(mingguLalu>0){
+
+persen=((selisih/mingguLalu)*100).toFixed(1);
+
+}
+
+let status="⚖️ Stabil";
+
+let warna="#38BDF8";
+
+if(selisih>0){
+
+status="📈 Naik";
+
+warna="#22C55E";
+
+}else if(selisih<0){
+
+status="📉 Turun";
+
+warna="#EF4444";
+
+}
+
+let insight="Performa stabil.";
+
+if(selisih>0){
+
+insight="Pertahankan strategi iklan dan stok produk.";
+
+}else if(selisih<0){
+
+insight="Pertimbangkan promo pada hari paling sepi.";
+
+}
+
+page.querySelector(".container").insertAdjacentHTML("beforeend",`
+
+<div class="card" id="mingguanCard">
+
+<h3>📅 Perbandingan Mingguan</h3>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:18px;">
+
+<div>
+
+<div style="color:var(--text2)">
+Minggu Ini
+</div>
+
+<h2>
+
+${formatNumber(mingguIni)}
+
+</h2>
+
+</div>
+
+<div>
+
+<div style="color:var(--text2)">
+Minggu Lalu
+</div>
+
+<h2>
+
+${formatNumber(mingguLalu)}
+
+</h2>
+
+</div>
+
+</div>
+
+<hr style="
+margin:18px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<h2 style="color:${warna}">
+
+${status}
+
+</h2>
+
+<p style="margin-top:8px;">
+
+Selisih :
+<b>
+
+${selisih>=0?"+":""}${formatNumber(selisih)}
+
+</b>
+
+(${persen}%)
+
+</p>
+
+<p style="
+margin-top:18px;
+color:var(--text2);
+line-height:1.7;">
+
+🤖 ${insight}
+
+</p>
+
+</div>
+
+`);
+
+}
+
+/* ===========================
+AUTO REFRESH
+=========================== */
+
+const renderGrafikPart92=renderGrafik;
+
+renderGrafik=function(){
+
+renderGrafikPart92();
+
+const lama=document.getElementById("mingguanCard");
+
+if(lama) lama.remove();
+
+renderPerbandinganMingguan();
+
+};
+
+renderGrafik();
+
+console.log("PART 9.2 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 9.3
+PERBANDINGAN BULANAN
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 9.3
+BULAN INI VS BULAN LALU
+=========================== */
+
+function renderPerbandinganBulanan(){
+
+const page=document.getElementById("grafik");
+
+if(!page) return;
+
+let bulanIni=0;
+let bulanLalu=0;
+
+const sekarang=new Date();
+
+const bulanSekarang=sekarang.getMonth();
+const tahunSekarang=sekarang.getFullYear();
+
+const bulanSebelumnya=
+bulanSekarang===0?11:bulanSekarang-1;
+
+const tahunBulanLalu=
+bulanSekarang===0?
+tahunSekarang-1:
+tahunSekarang;
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const jumlah=Number(item.jumlah);
+
+if(
+tgl.getMonth()===bulanSekarang &&
+tgl.getFullYear()===tahunSekarang
+){
+
+bulanIni+=jumlah;
+
+}
+
+if(
+tgl.getMonth()===bulanSebelumnya &&
+tgl.getFullYear()===tahunBulanLalu
+){
+
+bulanLalu+=jumlah;
+
+}
+
+});
+
+const selisih=bulanIni-bulanLalu;
+
+let persen=0;
+
+if(bulanLalu>0){
+
+persen=((selisih/bulanLalu)*100).toFixed(1);
+
+}
+
+let status="⚖️ Stabil";
+let warna="#38BDF8";
+
+if(selisih>0){
+
+status="📈 Naik";
+warna="#22C55E";
+
+}
+
+if(selisih<0){
+
+status="📉 Turun";
+warna="#EF4444";
+
+}
+
+let insight="Performa bulanan stabil.";
+
+if(selisih>0){
+
+insight="Penjualan bulan ini meningkat dibanding bulan lalu. Pertahankan strategi promosi.";
+
+}
+
+if(selisih<0){
+
+insight="Penjualan menurun. Evaluasi promo, iklan, dan stok SKU.";
+
+}
+
+const lama=document.getElementById("bulananCard");
+
+if(lama) lama.remove();
+
+page.querySelector(".container").insertAdjacentHTML("beforeend",`
+
+<div class="card" id="bulananCard">
+
+<h3>📅 Perbandingan Bulanan</h3>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:18px;">
+
+<div>
+
+<div style="color:var(--text2)">
+Bulan Ini
+</div>
+
+<h2>
+
+${formatNumber(bulanIni)}
+
+</h2>
+
+</div>
+
+<div>
+
+<div style="color:var(--text2)">
+Bulan Lalu
+</div>
+
+<h2>
+
+${formatNumber(bulanLalu)}
+
+</h2>
+
+</div>
+
+</div>
+
+<hr style="
+margin:18px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<h2 style="color:${warna}">
+
+${status}
+
+</h2>
+
+<p style="margin-top:8px">
+
+Selisih :
+<b>
+
+${selisih>=0?"+":""}${formatNumber(selisih)}
+
+</b>
+
+(${persen}%)
+
+</p>
+
+<p style="
+margin-top:18px;
+line-height:1.7;
+color:var(--text2);">
+
+🤖 ${insight}
+
+</p>
+
+</div>
+
+`);
+
+}
+
+/* ===========================
+AUTO REFRESH
+=========================== */
+
+const renderGrafikPart93=renderGrafik;
+
+renderGrafik=function(){
+
+renderGrafikPart93();
+
+renderPerbandinganBulanan();
+
+};
+
+renderGrafik();
+
+console.log("PART 9.3 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 7.1.1
+UPGRADE PROGRESS TARGET
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+const renderTargetLama=renderTarget;
+
+renderTarget=function(){
+
+renderTargetLama();
+
+let totalHariIni=0;
+
+const today=new Date().toISOString().split("T")[0];
+
+DIRNOTE.orders.forEach(function(item){
+
+if(item.tanggal===today){
+
+totalHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+let persen=0;
+
+if(DIRNOTE.target>0){
+
+persen=Math.round(
+(totalHariIni/DIRNOTE.target)*100
+);
+
+}
+
+if(persen>100) persen=100;
+
+const sisa=Math.max(
+0,
+DIRNOTE.target-totalHariIni
+);
+
+const progressCard=document.querySelectorAll("#target .card")[1];
+
+if(progressCard){
+
+progressCard.innerHTML=`
+
+<h3>
+
+🎯 Progress Hari Ini
+
+</h3>
+
+<h1 style="
+font-size:60px;
+margin-top:20px;">
+
+${persen}%
+
+</h1>
+
+<div style="
+height:16px;
+background:#334155;
+border-radius:30px;
+overflow:hidden;
+margin:20px 0;">
+
+<div style="
+height:100%;
+width:${persen}%;
+background:linear-gradient(90deg,#38BDF8,#22C55E);
+border-radius:30px;
+transition:.5s;">
+
+</div>
+
+</div>
+
+<div style="
+font-size:22px;
+font-weight:700;">
+
+${formatNumber(totalHariIni)}
+
+<span style="
+font-size:16px;
+color:#94A3B8;">
+
+/ ${formatNumber(DIRNOTE.target)}
+
+</span>
+
+</div>
+
+<div style="
+margin-top:8px;
+color:#94A3B8;">
+
+Order Hari Ini
+
+</div>
+
+<div style="
+margin-top:18px;
+padding:12px;
+background:#0B1220;
+border-radius:14px;">
+
+Sisa Target
+
+<b style="
+float:right;
+color:#F59E0B;">
+
+${formatNumber(sisa)}
+
+Order
+
+</b>
+
+</div>
+
+`;
+
+}
+
+};
+
+renderTarget();
+
+console.log("PART 7.1.1 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 10.A
+3 HARI TERAMAI
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 10.A
+3 HARI TERAMAI
+===================================== */
+
+const renderStatistikPart10A = renderStatistik;
+
+renderStatistik = function(){
+
+renderStatistikPart10A();
+
+const page=document.getElementById("statistik");
+
+if(!page) return;
+
+/* Hindari card dobel */
+
+const lama=document.getElementById("cardHariTeramai");
+
+if(lama) lama.remove();
+
+/* ===========================
+DATA HARI
+=========================== */
+
+const namaHari=[
+"Senin",
+"Selasa",
+"Rabu",
+"Kamis",
+"Jumat",
+"Sabtu"
+];
+
+let hariData={};
+
+namaHari.forEach(function(h){
+
+hariData[h]={
+total:0,
+jumlah:0,
+rata:0
+};
+
+});
+
+/* ===========================
+HITUNG
+=========================== */
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const day=tgl.getDay();
+
+/* Minggu dilewati */
+
+if(day===0) return;
+
+const hari=namaHari[day-1];
+
+hariData[hari].total+=Number(item.jumlah);
+
+hariData[hari].jumlah++;
+
+});
+
+/* ===========================
+RATA-RATA
+=========================== */
+
+namaHari.forEach(function(h){
+
+if(hariData[h].jumlah>0){
+
+hariData[h].rata=Math.round(
+
+hariData[h].total/
+
+hariData[h].jumlah
+
+);
+
+}
+
+});
+
+/* ===========================
+SORTING
+=========================== */
+
+const ranking=[...namaHari];
+
+ranking.sort(function(a,b){
+
+return hariData[b].rata-hariData[a].rata;
+
+});
+
+/* ===========================
+CARD
+=========================== */
+
+let html=`
+
+<div
+class="card"
+id="cardHariTeramai">
+
+<h2 style="margin-bottom:18px;">
+
+🔥 3 Hari Teramai
+
+</h2>
+
+`;
+
+const medal=["🥇","🥈","🥉"];
+
+for(let i=0;i<3;i++){
+
+const hari=ranking[i];
+
+html+=`
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 0;
+border-bottom:1px solid #334155;">
+
+<div>
+
+<b>
+
+${medal[i]} ${hari}
+
+</b>
+
+<br>
+
+<span style="
+font-size:12px;
+color:#94A3B8;">
+
+${hariData[hari].jumlah}
+Hari Data
+
+</span>
+
+</div>
+
+<div style="
+font-size:22px;
+font-weight:700;
+color:#22C55E;">
+
+${formatNumber(
+
+hariData[hari].rata
+
+)}
+
+</div>
+
+</div>
+
+`;
+
+}
+
+html+=`
+
+<p style="
+margin-top:18px;
+color:#94A3B8;
+line-height:1.7;">
+
+📈 Hari terbaik untuk
+meningkatkan stok,
+iklan dan live adalah
+
+<b style="color:#22C55E;">
+
+${ranking[0]}
+
+</b>
+
+karena memiliki
+rata-rata order tertinggi.
+
+</p>
+
+</div>
+
+`;
+
+page.querySelector(".container")
+
+.insertAdjacentHTML(
+
+"beforeend",
+
+html
+
+);
+
+};
+
+renderStatistik();
+
+console.log("PART 10.A SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 10.B
+3 HARI TERSEPI
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 10.B
+3 HARI TERSEPI
+===================================== */
+
+const renderStatistikPart10B = renderStatistik;
+
+renderStatistik = function(){
+
+renderStatistikPart10B();
+
+const page=document.getElementById("statistik");
+
+if(!page) return;
+
+/* Hapus card lama */
+
+const lama=document.getElementById("cardHariTersepi");
+
+if(lama) lama.remove();
+
+/* ===========================
+DATA HARI
+=========================== */
+
+const namaHari=[
+"Senin",
+"Selasa",
+"Rabu",
+"Kamis",
+"Jumat",
+"Sabtu"
+];
+
+let hariData={};
+
+namaHari.forEach(function(h){
+
+hariData[h]={
+total:0,
+jumlah:0,
+rata:0
+};
+
+});
+
+/* ===========================
+HITUNG
+=========================== */
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const day=tgl.getDay();
+
+/* Minggu tidak dihitung */
+
+if(day===0) return;
+
+const hari=namaHari[day-1];
+
+hariData[hari].total+=Number(item.jumlah);
+
+hariData[hari].jumlah++;
+
+});
+
+namaHari.forEach(function(h){
+
+if(hariData[h].jumlah>0){
+
+hariData[h].rata=Math.round(
+hariData[h].total/
+hariData[h].jumlah
+);
+
+}
+
+});
+
+/* ===========================
+URUTKAN PALING SEPI
+=========================== */
+
+const ranking=[...namaHari];
+
+ranking.sort(function(a,b){
+
+return hariData[a].rata-hariData[b].rata;
+
+});
+
+/* ===========================
+CARD
+=========================== */
+
+let html=`
+
+<div
+class="card"
+id="cardHariTersepi">
+
+<h2 style="margin-bottom:18px;">
+
+📉 3 Hari Tersepi
+
+</h2>
+
+`;
+
+const icon=["🥶","😴","⚠️"];
+
+for(let i=0;i<3;i++){
+
+const hari=ranking[i];
+
+html+=`
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 0;
+border-bottom:1px solid #334155;">
+
+<div>
+
+<b>
+
+${icon[i]} ${hari}
+
+</b>
+
+<br>
+
+<span style="
+font-size:12px;
+color:#94A3B8;">
+
+${hariData[hari].jumlah}
+Hari Data
+
+</span>
+
+</div>
+
+<div style="
+font-size:22px;
+font-weight:700;
+color:#EF4444;">
+
+${formatNumber(
+hariData[hari].rata
+)}
+
+</div>
+
+</div>
+
+`;
+
+}
+
+html+=`
+
+<p style="
+margin-top:18px;
+color:#94A3B8;
+line-height:1.7;">
+
+💡 Hari yang paling cocok
+untuk menjalankan promo,
+voucher, flash sale,
+iklan tambahan dan live
+adalah
+
+<b style="color:#F59E0B;">
+
+${ranking[0]}
+
+</b>
+
+karena memiliki rata-rata
+order terendah.
+
+</p>
+
+</div>
+
+`;
+
+page.querySelector(".container")
+.insertAdjacentHTML(
+"beforeend",
+html
+);
+
+};
+
+renderStatistik();
+
+console.log("PART 10.B SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 10.C
+GRAFIK HARI PENJUALAN
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 10.C
+GRAFIK RATA-RATA HARI
+===================================== */
+
+const renderStatistikPart10C = renderStatistik;
+
+renderStatistik = function(){
+
+renderStatistikPart10C();
+
+const page=document.getElementById("statistik");
+
+if(!page) return;
+
+const lama=document.getElementById("grafikHariMingguan");
+
+if(lama) lama.remove();
+
+const hariNama=[
+"Senin",
+"Selasa",
+"Rabu",
+"Kamis",
+"Jumat",
+"Sabtu"
+];
+
+let data={};
+
+hariNama.forEach(function(h){
+
+data[h]={
+total:0,
+jumlah:0,
+rata:0
+};
+
+});
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const day=tgl.getDay();
+
+if(day===0) return;
+
+const hari=hariNama[day-1];
+
+data[hari].total+=Number(item.jumlah);
+data[hari].jumlah++;
+
+});
+
+hariNama.forEach(function(h){
+
+if(data[h].jumlah){
+
+data[h].rata=Math.round(
+data[h].total/data[h].jumlah
+);
+
+}
+
+});
+
+let max=0;
+
+hariNama.forEach(function(h){
+
+if(data[h].rata>max){
+
+max=data[h].rata;
+
+}
+
+});
+
+let html=`
+
+<div class="card" id="grafikHariMingguan">
+
+<h2 style="margin-bottom:20px;">
+
+📊 Grafik Hari Penjualan
+
+</h2>
+
+`;
+
+hariNama.forEach(function(h){
+
+let persen=0;
+
+if(max>0){
+
+persen=(data[h].rata/max)*100;
+
+}
+
+let warna="#38BDF8";
+
+if(persen>=90){
+
+warna="#22C55E";
+
+}else if(persen<=45){
+
+warna="#EF4444";
+
+}else if(persen<=65){
+
+warna="#F59E0B";
+
+}
+
+html+=`
+
+<div style="margin-bottom:18px;">
+
+<div style="
+display:flex;
+justify-content:space-between;
+margin-bottom:6px;">
+
+<b>${h}</b>
+
+<span>
+
+${formatNumber(data[h].rata)}
+
+</span>
+
+</div>
+
+<div style="
+height:16px;
+background:#334155;
+border-radius:30px;
+overflow:hidden;">
+
+<div style="
+height:100%;
+width:${persen}%;
+background:${warna};
+border-radius:30px;
+transition:.5s;">
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+html+=`
+
+<div style="
+margin-top:20px;
+padding:15px;
+background:#0B1220;
+border-radius:14px;
+color:#94A3B8;
+line-height:1.8;">
+
+🟢 Hijau = Hari teramai<br>
+🟡 Kuning = Hari normal<br>
+🔴 Merah = Hari tersepi
+
+</div>
+
+</div>
+
+`;
+
+page.querySelector(".container").insertAdjacentHTML(
+
+"beforeend",
+
+html
+
+);
+
+};
+
+renderStatistik();
+
+console.log("PART 10.C SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 11
+BACKUP & IMPORT ORDER
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 11
+BACKUP & IMPORT ORDER
+===================================== */
+
+const renderOrderPagePart11 = renderOrderPage;
+
+renderOrderPage = function(){
+
+renderOrderPagePart11();
+
+const container=document.querySelector("#order .container");
+
+if(!container) return;
+
+/* Hapus jika sudah ada */
+
+const lama=document.getElementById("backupOrderCard");
+
+if(lama) lama.remove();
+
+/* Card Backup */
+
+const html=`
+
+<div class="card" id="backupOrderCard">
+
+<h2 style="margin-bottom:18px;">
+
+💾 Backup Data Order
+
+</h2>
+
+<button
+id="btnExportOrder"
+style="
+width:100%;
+padding:15px;
+border-radius:14px;
+background:#22C55E;
+color:#fff;
+font-size:15px;
+margin-bottom:12px;">
+
+Export JSON
+
+</button>
+
+<button
+id="btnImportOrder"
+style="
+width:100%;
+padding:15px;
+border-radius:14px;
+background:#2563EB;
+color:#fff;
+font-size:15px;">
+
+Import JSON
+
+</button>
+
+<input
+type="file"
+id="importOrderFile"
+accept=".json"
+style="display:none;">
+
+</div>
+
+`;
+
+container.insertAdjacentHTML("beforeend",html);
+
+/* ===========================
+EXPORT
+=========================== */
+
+document.getElementById("btnExportOrder").onclick=function(){
+
+const data=JSON.stringify(
+DIRNOTE.orders,
+null,
+2
+);
+
+const blob=new Blob(
+[data],
+{type:"application/json"}
+);
+
+const url=URL.createObjectURL(blob);
+
+const a=document.createElement("a");
+
+a.href=url;
+
+a.download="DIRNOTE_ORDER_BACKUP.json";
+
+a.click();
+
+URL.revokeObjectURL(url);
+
+};
+
+/* ===========================
+IMPORT
+=========================== */
+
+document.getElementById("btnImportOrder").onclick=function(){
+
+document.getElementById("importOrderFile").click();
+
+};
+
+document.getElementById("importOrderFile").onchange=function(e){
+
+const file=e.target.files[0];
+
+if(!file) return;
+
+const reader=new FileReader();
+
+reader.onload=function(){
+
+try{
+
+const data=JSON.parse(reader.result);
+
+if(!Array.isArray(data)){
+
+alert("File JSON tidak valid.");
+
+return;
+
+}
+
+if(!confirm("Import akan mengganti seluruh histori order. Lanjutkan?")){
+
+return;
+
+}
+
+DIRNOTE.orders=data;
+
+saveDatabase();
+
+renderDashboard();
+
+renderStatistik();
+
+renderGrafik();
+
+renderTarget();
+
+renderOrderPage();
+
+alert("✅ Data Order berhasil diimport.");
+
+}catch(err){
+
+alert("File JSON tidak valid.");
+
+}
+
+};
+
+reader.readAsText(file);
+
+};
+
+};
+
+renderOrderPage();
+
+console.log("PART 11 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 13
+PRIORITAS HUTANG BERDASARKAN NOMINAL
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 13
+WARNA PRIORITAS HUTANG
+===================================== */
+
+const renderHutangListPart13 = renderHutangList;
+
+renderHutangList = function(){
+
+renderHutangListPart13();
+
+const cards=document.querySelectorAll("#hutangList .card");
+
+DIRNOTE.hutang.forEach(function(item,index){
+
+if(!cards[index]) return;
+
+const nama=cards[index].querySelector("b");
+
+if(!nama) return;
+
+const sisa=Number(item.sisa||0);
+
+let warna="#22C55E";
+let badge="🟢 PRIORITAS RENDAH";
+
+if(sisa>=10000000){
+
+warna="#EF4444";
+badge="🔴 PRIORITAS TINGGI";
+
+}else if(sisa>=5000000){
+
+warna="#F59E0B";
+badge="🟠 PRIORITAS SEDANG";
+
+}
+
+nama.style.color=warna;
+
+nama.insertAdjacentHTML("beforebegin",`
+
+<div style="
+display:inline-block;
+margin-bottom:10px;
+padding:6px 12px;
+border-radius:30px;
+background:${warna};
+color:white;
+font-size:11px;
+font-weight:700;
+letter-spacing:.5px;">
+
+${badge}
+
+</div>
+
+`);
+
+cards[index].style.borderLeft=
+"6px solid "+warna;
+
+});
+
+};
+
+renderHutangList();
+
+console.log("PART 13 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 14 V2
+MENU PENGATURAN
+TEMPEL PALING BAWAH
+===================================== -->
+
+<style>
+
+#settingOverlay{
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+display:none;
+z-index:9998;
+}
+
+#settingPanel{
+position:fixed;
+top:0;
+right:-330px;
+width:300px;
+max-width:85%;
+height:100%;
+background:#1E293B;
+border-left:1px solid #334155;
+transition:.3s;
+z-index:9999;
+overflow:auto;
+}
+
+#settingPanel.show{
+right:0;
+}
+
+.settingHeader{
+padding:25px;
+font-size:22px;
+font-weight:700;
+border-bottom:1px solid #334155;
+}
+
+.settingItem{
+padding:18px 25px;
+border-bottom:1px solid rgba(255,255,255,.05);
+cursor:pointer;
+font-size:16px;
+}
+
+.settingItem:hover{
+background:#273449;
+}
+
+.settingVersion{
+padding:25px;
+font-size:13px;
+color:#94A3B8;
+text-align:center;
+}
+
+</style>
+
+<div id="settingOverlay"></div>
+
+<div id="settingPanel">
+
+<div class="settingHeader">
+⚙️ Pengaturan
+</div>
+
+<div class="settingItem" id="backupDatabase">
+💾 Backup Semua Data
+</div>
+
+<div class="settingItem" id="restoreDatabaseBtn">
+📂 Import Semua Data
+</div>
+
+<div class="settingItem" id="aboutApp">
+ℹ️ Tentang Dirnote
+</div>
+
+<div class="settingItem" id="resetDatabase">
+🗑 Reset Semua Data
+</div>
+
+<div class="settingVersion">
+
+Dirnote V2<br>
+Business Notebook
+
+</div>
+
+<input
+type="file"
+id="restoreFile"
+accept=".json"
+style="display:none">
+
+</div>
+
+<script>
+
+/* ==========================
+PART 14 V2
+========================== */
+
+const panel=document.getElementById("settingPanel");
+const overlay=document.getElementById("settingOverlay");
+
+/* tombol ☰ */
+
+document.querySelector(".header div:last-child").onclick=function(){
+
+panel.classList.add("show");
+overlay.style.display="block";
+
+};
+
+/* tutup */
+
+overlay.onclick=function(){
+
+panel.classList.remove("show");
+overlay.style.display="none";
+
+};
+
+/* BACKUP */
+
+document.getElementById("backupDatabase").onclick=function(){
+
+saveDatabase();
+
+const data=JSON.stringify(DIRNOTE,null,2);
+
+const blob=new Blob([data],{
+type:"application/json;charset=utf-8"
+});
+
+const url=URL.createObjectURL(blob);
+
+const a=document.createElement("a");
+
+a.href=url;
+a.download="DIRNOTE_BACKUP.json";
+document.body.appendChild(a);
+
+a.click();
+
+setTimeout(function(){
+
+URL.revokeObjectURL(url);
+a.remove();
+
+},100);
+
+};
+
+/* IMPORT */
+
+document.getElementById("restoreDatabaseBtn").onclick=function(){
+
+document.getElementById("restoreFile").click();
+
+};
+
+document.getElementById("restoreFile").onchange=function(e){
+
+const file=e.target.files[0];
+
+if(!file)return;
+
+const reader=new FileReader();
+
+reader.onload=function(){
+
+try{
+
+const data=JSON.parse(reader.result);
+
+if(!confirm("Import akan mengganti seluruh database. Lanjutkan?")){
+
+return;
+
+}
+
+DIRNOTE=data;
+
+saveDatabase();
+
+location.reload();
+
+}catch{
+
+alert("File backup tidak valid.");
+
+}
+
+};
+
+reader.readAsText(file);
+
+};
+
+/* RESET */
+
+document.getElementById("resetDatabase").onclick=function(){
+
+if(!confirm("Hapus seluruh data?")){
+
+return;
+
+}
+
+localStorage.removeItem(DB);
+
+location.reload();
+
+};
+
+/* ABOUT */
+
+document.getElementById("aboutApp").onclick=function(){
+
+alert(
+"Dirnote V2\n\nBusiness Notebook\n\nVersi 2.0\n\n© Dirman"
+);
+
+};
+
+console.log("PART 14 V2 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 15.1
+HOME PREMIUM LAYOUT
+TEMPEL PALING BAWAH
+===================================== -->
+
+<style>
+
+.homePremium{
+display:flex;
+flex-direction:column;
+gap:18px;
+margin-top:18px;
+}
+
+.heroPremium{
+
+background:linear-gradient(135deg,#2563EB,#38BDF8);
+
+border-radius:28px;
+
+padding:26px;
+
+color:#fff;
+
+box-shadow:0 20px 45px rgba(37,99,235,.28);
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.heroPremium:before{
+
+content:"";
+
+position:absolute;
+
+right:-35px;
+
+top:-35px;
+
+width:150px;
+
+height:150px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:50%;
+
+}
+
+.heroPremium:after{
+
+content:"";
+
+position:absolute;
+
+right:40px;
+
+bottom:-55px;
+
+width:110px;
+
+height:110px;
+
+background:rgba(255,255,255,.06);
+
+border-radius:50%;
+
+}
+
+.heroHello{
+
+font-size:14px;
+
+opacity:.9;
+
+}
+
+.heroName{
+
+font-size:28px;
+
+font-weight:800;
+
+margin-top:6px;
+
+}
+
+.heroDate{
+
+margin-top:8px;
+
+font-size:14px;
+
+opacity:.92;
+
+}
+
+.heroProgress{
+
+margin-top:25px;
+
+}
+
+.heroProgressTitle{
+
+display:flex;
+
+justify-content:space-between;
+
+font-size:14px;
+
+margin-bottom:10px;
+
+}
+
+.heroBar{
+
+height:14px;
+
+background:rgba(255,255,255,.22);
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.heroBarValue{
+
+height:100%;
+
+width:0%;
+
+background:#fff;
+
+border-radius:30px;
+
+transition:.6s;
+
+}
+
+.heroOrder{
+
+margin-top:14px;
+
+font-size:28px;
+
+font-weight:800;
+
+}
+
+.heroTarget{
+
+font-size:15px;
+
+opacity:.9;
+
+}
+
+.kpiGrid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+}
+
+.kpiCard{
+
+background:#1E293B;
+
+border-radius:22px;
+
+padding:18px;
+
+border:1px solid #334155;
+
+}
+
+.kpiLabel{
+
+font-size:13px;
+
+color:#94A3B8;
+
+}
+
+.kpiValue{
+
+font-size:30px;
+
+font-weight:800;
+
+margin-top:10px;
+
+}
+
+</style>
+
+<script>
+
+const renderDashboardPart151=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart151();
+
+const home=document.querySelector("#home .container");
+
+if(!home) return;
+
+const lama=document.getElementById("homePremium");
+
+if(lama) lama.remove();
+
+const today=new Date();
+
+const namaHari=[
+
+"Minggu",
+
+"Senin",
+
+"Selasa",
+
+"Rabu",
+
+"Kamis",
+
+"Jumat",
+
+"Sabtu"
+
+];
+
+const namaBulan=[
+
+"Januari",
+
+"Februari",
+
+"Maret",
+
+"April",
+
+"Mei",
+
+"Juni",
+
+"Juli",
+
+"Agustus",
+
+"September",
+
+"Oktober",
+
+"November",
+
+"Desember"
+
+];
+
+let orderHariIni=0;
+
+DIRNOTE.orders.forEach(function(item){
+
+if(item.tanggal==today.toISOString().split("T")[0]){
+
+orderHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+let persen=0;
+
+if(DIRNOTE.target>0){
+
+persen=Math.round(
+
+(orderHariIni/DIRNOTE.target)*100
+
+);
+
+}
+
+if(persen>100) persen=100;
+
+home.insertAdjacentHTML("afterbegin",`
+
+<div id="homePremium" class="homePremium">
+
+<div class="heroPremium">
+
+<div class="heroHello">
+
+👋 Selamat Datang
+
+</div>
+
+<div class="heroName">
+
+Dirman
+
+</div>
+
+<div class="heroDate">
+
+${namaHari[today.getDay()]},
+
+${today.getDate()}
+
+${namaBulan[today.getMonth()]}
+
+${today.getFullYear()}
+
+</div>
+
+<div class="heroProgress">
+
+<div class="heroProgressTitle">
+
+<span>Progress Hari Ini</span>
+
+<b>${persen}%</b>
+
+</div>
+
+<div class="heroBar">
+
+<div
+
+class="heroBarValue"
+
+style="width:${persen}%">
+
+</div>
+
+</div>
+
+<div class="heroOrder">
+
+${formatNumber(orderHariIni)}
+
+</div>
+
+<div class="heroTarget">
+
+Target
+
+${formatNumber(DIRNOTE.target)}
+
+Order
+
+</div>
+
+</div>
+
+</div>
+
+<div class="kpiGrid">
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+📦 Order Hari Ini
+
+</div>
+
+<div class="kpiValue">
+
+${formatNumber(orderHariIni)}
+
+</div>
+
+</div>
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+🎯 Target
+
+</div>
+
+<div class="kpiValue">
+
+${formatNumber(DIRNOTE.target)}
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderDashboard();
+
+console.log("PART 15.1 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 15.2
+HOME PREMIUM KPI + AI
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* ===========================
+PART 15.2
+HOME PREMIUM KPI
+=========================== */
+
+const renderDashboardPart152 = renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart152();
+
+const premium=document.getElementById("homePremium");
+
+if(!premium) return;
+
+/* Hapus jika sudah ada */
+
+const lama=document.getElementById("premiumSection");
+
+if(lama) lama.remove();
+
+/* ===========================
+HITUNG DATA
+=========================== */
+
+let totalOrder=0;
+let totalHariIni=0;
+
+const today=new Date().toISOString().split("T")[0];
+
+DIRNOTE.orders.forEach(function(item){
+
+totalOrder+=Number(item.jumlah);
+
+if(item.tanggal==today){
+
+totalHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+const rata=
+
+DIRNOTE.orders.length?
+
+Math.round(totalOrder/DIRNOTE.orders.length):0;
+
+const sisa=Math.max(
+
+0,
+
+DIRNOTE.target-totalHariIni
+
+);
+
+let skor=0;
+
+if(DIRNOTE.target>0){
+
+skor=Math.round(
+
+(totalHariIni/DIRNOTE.target)*100
+
+);
+
+}
+
+if(skor>100) skor=100;
+
+/* ===========================
+AI INSIGHT
+=========================== */
+
+let insight="";
+
+if(totalHariIni>=DIRNOTE.target){
+
+insight="🔥 Target hari ini telah tercapai. Pertahankan performa dan pastikan stok produk aman.";
+
+}else if(totalHariIni>=DIRNOTE.target*0.7){
+
+insight="📈 Progress sudah bagus. Sedikit dorongan melalui Live atau Flash Sale berpotensi mencapai target.";
+
+}else{
+
+insight="⚠️ Order masih di bawah target. Fokus pada promo, iklan, dan produk hero hari ini.";
+
+}
+
+/* ===========================
+TAMPILKAN
+=========================== */
+
+premium.insertAdjacentHTML("beforeend",`
+
+<div id="premiumSection">
+
+<div class="kpiGrid">
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+📊 Rata-rata Order
+
+</div>
+
+<div class="kpiValue">
+
+${formatNumber(rata)}
+
+</div>
+
+</div>
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+🚀 Sisa Target
+
+</div>
+
+<div class="kpiValue">
+
+${formatNumber(sisa)}
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:16px;">
+
+<h3>
+
+🤖 AI Insight
+
+</h3>
+
+<div style="
+padding:6px 12px;
+background:#2563EB;
+border-radius:20px;
+font-size:12px;">
+
+Skor ${skor}%
+
+</div>
+
+</div>
+
+<p style="
+line-height:1.9;
+color:#94A3B8;">
+
+${insight}
+
+</p>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderDashboard();
+
+console.log("PART 15.2 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 15.3
+QUICK ACTION + AKTIVITAS
+TEMPEL PALING BAWAH
+===================================== -->
+
+<style>
+
+.quickGrid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+margin-top:18px;
+}
+
+.quickBtn{
+background:#1E293B;
+border:1px solid #334155;
+border-radius:20px;
+padding:16px 10px;
+text-align:center;
+cursor:pointer;
+transition:.25s;
+}
+
+.quickBtn:active{
+transform:scale(.96);
+}
+
+.quickIcon{
+font-size:28px;
+margin-bottom:8px;
+}
+
+.quickText{
+font-size:12px;
+color:#94A3B8;
+font-weight:600;
+}
+
+.activityCard{
+margin-top:18px;
+background:#1E293B;
+border:1px solid #334155;
+border-radius:22px;
+padding:20px;
+}
+
+.activityItem{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 0;
+border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.activityItem:last-child{
+border-bottom:none;
+}
+
+.activityLeft b{
+display:block;
+font-size:15px;
+}
+
+.activityLeft span{
+font-size:12px;
+color:#94A3B8;
+}
+
+.activityRight{
+font-size:13px;
+color:#38BDF8;
+font-weight:700;
+}
+
+</style>
+
+<script>
+
+/* =====================================
+PART 15.3
+QUICK ACTION
+===================================== */
+
+const renderDashboardPart153=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart153();
+
+const premium=document.getElementById("homePremium");
+
+if(!premium) return;
+
+const lama=document.getElementById("quickActionHome");
+
+if(lama) lama.remove();
+
+let terakhir=[...DIRNOTE.orders];
+
+terakhir.sort(function(a,b){
+return b.id-a.id;
+});
+
+terakhir=terakhir.slice(0,5);
+
+let html=`
+
+<div id="quickActionHome">
+
+<div class="card">
+
+<h3 style="margin-bottom:18px;">
+
+⚡ Quick Action
+
+</h3>
+
+<div class="quickGrid">
+
+<div class="quickBtn" onclick="document.querySelector('[data-page=order]').click()">
+
+<div class="quickIcon">➕</div>
+
+<div class="quickText">
+
+Tambah
+
+</div>
+
+</div>
+
+<div class="quickBtn" onclick="document.querySelector('[data-page=target]').click()">
+
+<div class="quickIcon">🎯</div>
+
+<div class="quickText">
+
+Target
+
+</div>
+
+</div>
+
+<div class="quickBtn" onclick="document.querySelector('[data-page=statistik]').click()">
+
+<div class="quickIcon">📊</div>
+
+<div class="quickText">
+
+Statistik
+
+</div>
+
+</div>
+
+<div class="quickBtn" onclick="document.querySelector('[data-page=hutang]').click()">
+
+<div class="quickIcon">💰</div>
+
+<div class="quickText">
+
+Hutang
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="activityCard">
+
+<h3 style="margin-bottom:18px;">
+
+📋 Aktivitas Terakhir
+
+</h3>
+
+`;
+
+if(terakhir.length==0){
+
+html+=`
+
+<div style="
+text-align:center;
+padding:25px;
+color:#94A3B8;">
+
+Belum ada aktivitas.
+
+</div>
+
+`;
+
+}else{
+
+terakhir.forEach(function(item){
+
+html+=`
+
+<div class="activityItem">
+
+<div class="activityLeft">
+
+<b>
+
+${formatNumber(item.jumlah)} Order
+
+</b>
+
+<span>
+
+${item.tanggal}
+
+</span>
+
+</div>
+
+<div class="activityRight">
+
+${item.catatan||"Order"}
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+html+=`
+
+</div>
+
+</div>
+
+`;
+
+premium.insertAdjacentHTML("beforeend",html);
+
+};
+
+renderDashboard();
+
+console.log("PART 15.3 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 15.4
+INSIGHT PENJUALAN HOME
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 15.4
+INSIGHT PENJUALAN
+===================================== */
+
+const renderDashboardPart154=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart154();
+
+const premium=document.getElementById("homePremium");
+
+if(!premium) return;
+
+const lama=document.getElementById("homeInsight");
+
+if(lama) lama.remove();
+
+const namaHari=[
+"Senin",
+"Selasa",
+"Rabu",
+"Kamis",
+"Jumat",
+"Sabtu"
+];
+
+let data={};
+
+namaHari.forEach(function(h){
+
+data[h]={
+total:0,
+jumlah:0,
+rata:0
+};
+
+});
+
+/* =====================
+HITUNG RATA-RATA HARI
+===================== */
+
+DIRNOTE.orders.forEach(function(item){
+
+const tgl=new Date(item.tanggal);
+
+if(isNaN(tgl)) return;
+
+const day=tgl.getDay();
+
+if(day===0) return;
+
+const hari=namaHari[day-1];
+
+data[hari].total+=Number(item.jumlah);
+data[hari].jumlah++;
+
+});
+
+namaHari.forEach(function(h){
+
+if(data[h].jumlah){
+
+data[h].rata=Math.round(
+data[h].total/data[h].jumlah
+);
+
+}
+
+});
+
+let ranking=[...namaHari];
+
+ranking.sort(function(a,b){
+
+return data[b].rata-data[a].rata;
+
+});
+
+const terbaik=ranking[0];
+const tersepi=ranking[ranking.length-1];
+
+/* =====================
+MINGGU INI VS LALU
+===================== */
+
+let mingguIni=0;
+let mingguLalu=0;
+
+const now=new Date();
+
+function awalMinggu(t){
+
+const d=new Date(t);
+
+let h=d.getDay();
+
+if(h===0) h=7;
+
+d.setHours(0,0,0,0);
+
+d.setDate(d.getDate()-(h-1));
+
+return d;
+
+}
+
+const awal=awalMinggu(now);
+
+const awalLalu=new Date(awal);
+
+awalLalu.setDate(awalLalu.getDate()-7);
+
+const akhirLalu=new Date(awal);
+
+akhirLalu.setDate(akhirLalu.getDate()-1);
+
+DIRNOTE.orders.forEach(function(item){
+
+const t=new Date(item.tanggal);
+
+if(isNaN(t)) return;
+
+if(t.getDay()===0) return;
+
+const j=Number(item.jumlah);
+
+if(t>=awal){
+
+mingguIni+=j;
+
+}else if(t>=awalLalu && t<=akhirLalu){
+
+mingguLalu+=j;
+
+}
+
+});
+
+const selisih=mingguIni-mingguLalu;
+
+let warna="#38BDF8";
+let status="⚖️ Stabil";
+
+if(selisih>0){
+
+warna="#22C55E";
+status="📈 Naik";
+
+}else if(selisih<0){
+
+warna="#EF4444";
+status="📉 Turun";
+
+}
+
+/* =====================
+TAMPILKAN
+===================== */
+
+premium.insertAdjacentHTML("beforeend",`
+
+<div id="homeInsight" class="card">
+
+<h3 style="margin-bottom:18px;">
+
+📊 Insight Penjualan
+
+</h3>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;">
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+🔥 Hari Teramai
+
+</div>
+
+<div class="kpiValue">
+
+${terbaik}
+
+</div>
+
+</div>
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+🥶 Hari Tersepi
+
+</div>
+
+<div class="kpiValue">
+
+${tersepi}
+
+</div>
+
+</div>
+
+</div>
+
+<div style="
+margin-top:20px;
+padding:18px;
+border-radius:18px;
+background:#0B1220;">
+
+<div style="
+display:flex;
+justify-content:space-between;">
+
+<span>Minggu Ini</span>
+
+<b>
+
+${formatNumber(mingguIni)}
+
+</b>
+
+</div>
+
+<div style="
+display:flex;
+justify-content:space-between;
+margin-top:10px;">
+
+<span>Minggu Lalu</span>
+
+<b>
+
+${formatNumber(mingguLalu)}
+
+</b>
+
+</div>
+
+<hr style="
+margin:18px 0;
+border:none;
+border-top:1px solid #334155;">
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:center;">
+
+<span>
+
+Performa
+
+</span>
+
+<b style="color:${warna}">
+
+${status}
+
+</b>
+
+</div>
+
+</div>
+
+<div style="
+margin-top:18px;
+padding:16px;
+border-radius:16px;
+background:#1E293B;
+line-height:1.8;
+color:#94A3B8;">
+
+💡 <b style="color:white;">Rekomendasi AI</b><br><br>
+
+Naikkan budget iklan pada <b style="color:#22C55E;">${terbaik}</b> karena memiliki performa terbaik. Jalankan Flash Sale, Voucher, atau Live Shopping pada <b style="color:#F59E0B;">${tersepi}</b> agar penjualan lebih merata.
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderDashboard();
+
+console.log("PART 15.4 SELESAI");
+
+</script>
+
+<!-- =====================================
+DIRNOTE V2
+PART 15.5
+FORECAST AI + SKOR BISNIS
+TEMPEL PALING BAWAH
+===================================== -->
+
+<script>
+
+/* =====================================
+PART 15.5
+FORECAST AI
+===================================== */
+
+const renderDashboardPart155=renderDashboard;
+
+renderDashboard=function(){
+
+renderDashboardPart155();
+
+const premium=document.getElementById("homePremium");
+
+if(!premium) return;
+
+const lama=document.getElementById("forecastCard");
+
+if(lama) lama.remove();
+
+/* ===========================
+HITUNG DATA
+=========================== */
+
+let orderHariIni=0;
+
+const today=new Date().toISOString().split("T")[0];
+
+DIRNOTE.orders.forEach(function(item){
+
+if(item.tanggal===today){
+
+orderHariIni+=Number(item.jumlah);
+
+}
+
+});
+
+const target=DIRNOTE.target;
+
+const sisa=Math.max(0,target-orderHariIni);
+
+let persen=0;
+
+if(target>0){
+
+persen=Math.round((orderHariIni/target)*100);
+
+}
+
+if(persen>100) persen=100;
+
+/* ===========================
+SKOR
+=========================== */
+
+let warna="#EF4444";
+let status="Perlu Ditingkatkan";
+let icon="🔴";
+
+if(persen>=80){
+
+warna="#22C55E";
+status="Sangat Baik";
+icon="🟢";
+
+}else if(persen>=60){
+
+warna="#F59E0B";
+status="Baik";
+icon="🟡";
+
+}
+
+/* ===========================
+FORECAST
+=========================== */
+
+let forecast="";
+
+if(persen>=100){
+
+forecast="🎉 Target hari ini telah tercapai. Fokus menjaga kualitas layanan dan siapkan stok untuk besok.";
+
+}else if(persen>=80){
+
+forecast="🚀 Peluang mencapai target sangat besar. Tambahkan Live Shopping atau Flash Sale agar target terlampaui.";
+
+}else if(persen>=50){
+
+forecast="📈 Performa cukup baik. Tingkatkan iklan dan dorong produk hero agar target tercapai.";
+
+}else{
+
+forecast="⚠️ Progress masih rendah. Jalankan promo, voucher, live, atau iklan tambahan agar penjualan meningkat.";
+
+}
+
+/* ===========================
+CARD
+=========================== */
+
+premium.insertAdjacentHTML("beforeend",`
+
+<div id="forecastCard" class="card">
+
+<h3 style="margin-bottom:18px;">
+
+🎯 Forecast Target Hari Ini
+
+</h3>
+
+<div style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;">
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+Progress
+
+</div>
+
+<div class="kpiValue">
+
+${persen}%
+
+</div>
+
+</div>
+
+<div class="kpiCard">
+
+<div class="kpiLabel">
+
+Sisa Target
+
+</div>
+
+<div class="kpiValue">
+
+${formatNumber(sisa)}
+
+</div>
+
+</div>
+
+</div>
+
+<div style="
+margin-top:20px;
+height:14px;
+background:#334155;
+border-radius:30px;
+overflow:hidden;">
+
+<div style="
+height:100%;
+width:${persen}%;
+background:${warna};
+transition:.6s;">
+
+</div>
+
+</div>
+
+<div style="
+margin-top:20px;
+padding:18px;
+background:#0B1220;
+border-radius:18px;">
+
+<div style="
+display:flex;
+justify-content:space-between;
+align-items:center;">
+
+<span>
+
+🏆 Skor Bisnis
+
+</span>
+
+<b style="color:${warna};">
+
+${icon} ${status}
+
+</b>
+
+</div>
+
+<div style="
+margin-top:15px;
+line-height:1.8;
+color:#94A3B8;">
+
+🤖 ${forecast}
+
+</div>
+
+</div>
+
+</div>
+
+`);
+
+};
+
+renderDashboard();
+
+console.log("PART 15.5 SELESAI");
+
+</script>
+
+</body>
+
+</html>
